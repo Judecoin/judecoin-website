@@ -4617,3 +4617,6 @@ footer.site-footer{
     grid-template-columns: minmax(0, 1fr) !important;
   }
 }
+
+.roadmap-item[id]{scroll-margin-top:145px}
+.roadmap-item:target .roadmap-item-text{font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#389e83}

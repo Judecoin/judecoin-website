@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1" name="viewport">
-<title>Service Node | Judecoin</title>
-<meta content="Judecoin Service Node 정보, 스테이킹 요건, 운영자 가이드 및 네트워크 인프라 자료입니다." name="description">
+<title>서비스 노드 | Judecoin</title>
+<meta content="Judecoin 서비스 노드를 설치하고 등록하는 방법부터 JUDE 스테이킹, 노드 상태 확인, 재시작과 복구까지 단계별로 안내합니다." name="description">
 <script src="../assets/js/auto-theme.js?v=20261218r3"></script>
 <link href="../assets/css/base.css" rel="stylesheet">
 <link href="../assets/css/theme.css" rel="stylesheet">
@@ -12,25 +12,25 @@
 <link href="../assets/css/footer.css" rel="stylesheet">
 <link href="../assets/css/components.css" rel="stylesheet">
 <link href="../assets/css/pages/service-nodes.css?v=20260531-service-nav-fixed-v3" rel="stylesheet">
-<link href="../assets/css/site-complete-fixes.css?v=20260603-hero-wrap-android-final-v2" rel="stylesheet">
-<meta content="notranslate" name="google"><meta content="index, follow" name="robots"><link href="https://www.judecoin.info/ko/service-nodes.html" rel="canonical"><link href="https://www.judecoin.info/service-nodes.html" hreflang="en" rel="alternate"><link href="https://www.judecoin.info/zh-CN/service-nodes.html" hreflang="zh-CN" rel="alternate"><link href="https://www.judecoin.info/zh-TW/service-nodes.html" hreflang="zh-TW" rel="alternate"><link href="https://www.judecoin.info/de/service-nodes.html" hreflang="de" rel="alternate"><link href="https://www.judecoin.info/ja/service-nodes.html" hreflang="ja" rel="alternate"><link href="https://www.judecoin.info/ko/service-nodes.html" hreflang="ko" rel="alternate"><link href="https://www.judecoin.info/it/service-nodes.html" hreflang="it" rel="alternate"><link href="https://www.judecoin.info/nl/service-nodes.html" hreflang="nl" rel="alternate"><link href="https://www.judecoin.info/ru/service-nodes.html" hreflang="ru" rel="alternate"><link href="https://www.judecoin.info/es/service-nodes.html" hreflang="es" rel="alternate"><link href="https://www.judecoin.info/service-nodes.html" hreflang="x-default" rel="alternate"><meta content="website" property="og:type"><meta content="Judecoin" property="og:site_name"><meta content="Service Node | Judecoin" property="og:title"><meta content="Judecoin Service Node 정보, 스테이킹 요건, 운영자 가이드 및 네트워크 인프라 자료입니다." property="og:description"><meta content="https://www.judecoin.info/ko/service-nodes.html" property="og:url"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" property="og:image"><meta content="ko_KR" property="og:locale"><meta content="summary_large_image" name="twitter:card"><meta content="Service Node | Judecoin" name="twitter:title"><meta content="Judecoin Service Node 정보, 스테이킹 요건, 운영자 가이드 및 네트워크 인프라 자료입니다." name="twitter:description"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" name="twitter:image"><link href="../assets/css/community-icons.css?v=20260909-final" rel="stylesheet"></head>
+<link href="../assets/css/site-complete-fixes.css?v=20261218r10" rel="stylesheet">
+<meta content="notranslate" name="google"><meta content="index, follow" name="robots"><link href="https://www.judecoin.info/ko/service-nodes.html" rel="canonical"><link href="https://www.judecoin.info/service-nodes.html" hreflang="en" rel="alternate"><link href="https://www.judecoin.info/zh-CN/service-nodes.html" hreflang="zh-CN" rel="alternate"><link href="https://www.judecoin.info/zh-TW/service-nodes.html" hreflang="zh-TW" rel="alternate"><link href="https://www.judecoin.info/de/service-nodes.html" hreflang="de" rel="alternate"><link href="https://www.judecoin.info/ja/service-nodes.html" hreflang="ja" rel="alternate"><link href="https://www.judecoin.info/ko/service-nodes.html" hreflang="ko" rel="alternate"><link href="https://www.judecoin.info/it/service-nodes.html" hreflang="it" rel="alternate"><link href="https://www.judecoin.info/nl/service-nodes.html" hreflang="nl" rel="alternate"><link href="https://www.judecoin.info/ru/service-nodes.html" hreflang="ru" rel="alternate"><link href="https://www.judecoin.info/es/service-nodes.html" hreflang="es" rel="alternate"><link href="https://www.judecoin.info/service-nodes.html" hreflang="x-default" rel="alternate"><meta content="website" property="og:type"><meta content="Judecoin" property="og:site_name"><meta content="서비스 노드 | Judecoin" property="og:title"><meta content="Judecoin 서비스 노드를 설치하고 등록하는 방법부터 JUDE 스테이킹, 노드 상태 확인, 재시작과 복구까지 단계별로 안내합니다." property="og:description"><meta content="https://www.judecoin.info/ko/service-nodes.html" property="og:url"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" property="og:image"><meta content="ko_KR" property="og:locale"><meta content="summary_large_image" name="twitter:card"><meta content="서비스 노드 | Judecoin" name="twitter:title"><meta content="Judecoin 서비스 노드를 설치하고 등록하는 방법부터 JUDE 스테이킹, 노드 상태 확인, 재시작과 복구까지 단계별로 안내합니다." name="twitter:description"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" name="twitter:image"><link href="../assets/css/community-icons.css?v=20260909-final" rel="stylesheet"></head>
 <body class="service-nodes-body" data-i18n-mode="translated" data-selected-lang="ko">
 <header class="site-header">
 <a class="logo notranslate" href="index.html" title="홈"><span class="logo-mark"><img alt="Judecoin" src="../assets/images/judecoin-logo.png"></span><span class="logo-word">JUDECOIN</span></a>
-<nav class="nav"><div class="nav-item"><button class="nav-button" type="button">Judecoin</button><div class="dropdown"><a href="what-is-judecoin.html">Judecoin이란?</a><a href="why-buy-jude.html">왜 $JUDE를 구매해야 하나요?</a><a href="roadmap.html">로드맵</a><a href="faq.html">FAQ</a></div></div><div class="nav-item"><button class="nav-button" type="button">스테이킹</button><div class="dropdown"><a href="how-do-I-stake-$JUDE.html">$JUDE는 어떻게 스테이킹하나요?</a><a aria-current="page" class="active" href="service-nodes.html">서비스 노드</a></div></div><div class="nav-item"><button class="nav-button" type="button">빌드</button><div class="dropdown"><a href="what-can-be-built.html">무엇을 만들 수 있나요?</a><a href="atomic-swaps.html">아토믹 스왑</a><a href="https://www.judeblock.org/" rel="noopener noreferrer" target="_blank">블록체인 탐색기 Ⅰ</a><a href="https://www.judeblock.net" rel="noopener noreferrer" target="_blank">블록체인 탐색기 Ⅱ</a><a href="https://judeblock.io" rel="noopener noreferrer" target="_blank">블록체인 탐색기 Ⅲ</a></div></div><div class="nav-item"><button class="nav-button" type="button">커뮤니티</button><div class="dropdown"><a href="get-involved.html">참여하기</a><a href="who-uses-judecoin.html">누가 Judecoin을 사용하나요?</a><a href="community-news.html">커뮤니티 뉴스</a><a href="security.html">보안 센터</a><a href="join-us.html">참여하기</a></div></div></nav>
+<nav class="nav"><div class="nav-item"><button class="nav-button" type="button">Judecoin</button><div class="dropdown"><a href="what-is-judecoin.html">Judecoin이란?</a><a href="why-buy-jude.html">왜 $JUDE를 구매하나요?</a><a href="consensus-evolution.html">합의 방식의 변화</a><a href="roadmap.html">로드맵</a><a href="faq.html">자주 묻는 질문</a></div></div><div class="nav-item"><button class="nav-button" type="button">스테이킹</button><div class="dropdown"><a href="how-do-I-stake-$JUDE.html">$JUDE는 어떻게 스테이킹하나요?</a><a aria-current="page" class="active" href="service-nodes.html">서비스 노드</a></div></div><div class="nav-item"><button class="nav-button" type="button">개발</button><div class="dropdown"><a href="what-can-be-built.html">무엇을 만들 수 있나요?</a><a href="atomic-swaps.html">아토믹 스왑</a><a href="https://www.judeblock.org/" rel="noopener noreferrer" target="_blank">블록 탐색기 Ⅰ</a><a href="https://www.judeblock.net" rel="noopener noreferrer" target="_blank">블록 탐색기 Ⅱ</a><a href="https://judeblock.io" rel="noopener noreferrer" target="_blank">블록 탐색기 Ⅲ</a></div></div><div class="nav-item"><button class="nav-button" type="button">커뮤니티</button><div class="dropdown"><a href="get-involved.html">프로젝트에 기여하기</a><a href="who-uses-judecoin.html">누가 Judecoin을 사용하나요?</a><a href="community-news.html">커뮤니티 뉴스</a><a href="security.html">보안 센터</a><a href="join-us.html">커뮤니티 참여하기</a></div></div></nav>
 <div class="header-actions"><div aria-label="언어" class="lang-switch notranslate" translate="no">
-<button aria-expanded="false" aria-haspopup="true" aria-label="Language: 한국어" class="control lang-button notranslate" translate="no" type="button">한국어 <span aria-hidden="true">⌃</span></button>
+<button aria-expanded="false" aria-haspopup="true" aria-label="언어 선택, 현재 한국어" class="control lang-button notranslate" translate="no" type="button">한국어 <span aria-hidden="true">⌃</span></button>
 <div class="lang-menu notranslate" role="menu" translate="no">
 <a class="notranslate" data-lang="en" href="../service-nodes.html" role="menuitem" translate="no">English</a>
-<a class="notranslate" data-lang="zh-CN" href="../zh-CN/service-nodes.html" role="menuitem" translate="no">简体中文</a>
-<a class="notranslate" data-lang="zh-TW" href="../zh-TW/service-nodes.html" role="menuitem" translate="no">繁體中文</a>
 <a class="notranslate" data-lang="de" href="../de/service-nodes.html" role="menuitem" translate="no">Deutsch</a>
-<a class="notranslate" data-lang="ja" href="../ja/service-nodes.html" role="menuitem" translate="no">日本語</a>
-<a aria-current="true" class="active notranslate" data-lang="ko" href="../ko/service-nodes.html" role="menuitem" translate="no">한국어</a>
+<a class="notranslate" data-lang="es" href="../es/service-nodes.html" role="menuitem" translate="no">Español</a>
 <a class="notranslate" data-lang="it" href="../it/service-nodes.html" role="menuitem" translate="no">Italiano</a>
 <a class="notranslate" data-lang="nl" href="../nl/service-nodes.html" role="menuitem" translate="no">Nederlands</a>
 <a class="notranslate" data-lang="ru" href="../ru/service-nodes.html" role="menuitem" translate="no">русский язык</a>
-<a class="notranslate" data-lang="es" href="../es/service-nodes.html" role="menuitem" translate="no">Español</a>
+<a class="notranslate" data-lang="ja" href="../ja/service-nodes.html" role="menuitem" translate="no">日本語</a>
+<a aria-current="true" class="active notranslate" data-lang="ko" href="../ko/service-nodes.html" role="menuitem" translate="no">한국어</a>
+<a class="notranslate" data-lang="zh-CN" href="../zh-CN/service-nodes.html" role="menuitem" translate="no">简体中文</a>
+<a class="notranslate" data-lang="zh-TW" href="../zh-TW/service-nodes.html" role="menuitem" translate="no">繁體中文</a>
 </div>
 </div><button aria-label="테마 전환" class="control" data-theme-toggle="">☾</button><a aria-label="지갑 다운로드" class="btn btn-primary header-download-link" href="downloads.html" title="지갑 다운로드">지갑 다운로드</a></div>
 </header>
@@ -38,7 +38,7 @@
 <section aria-labelledby="service-title" class="service-shell service-hero service-hero-operational">
 <div class="hero-copy hero-copy-operational">
 <h1 class="hero-title" id="service-title">서비스 노드</h1>
-<p>서비스 노드는 Judecoin 네트워크에서 상시 가동하는 서버입니다. 23,600 JUDE를 예치하고 서버를 안정적으로 운영하면 Judecoin의 지분 증명 네트워크에 기여하고 스테이킹에 참여해 블록 보상 자격을 얻을 수 있습니다.</p>
+<p>서비스 노드는 Judecoin의 지분 증명 네트워크를 운영하기 위해 상시 가동하는 서버입니다. 노드 하나에 필요한 스테이킹 수량은 총 23,600 JUDE입니다. 네트워크 요건을 충족한 노드는 블록 보상을 받을 자격을 갖춥니다.</p>
 </div>
 <aside aria-label="기본 절차" class="service-flow-card">
 <div class="flow-title">기본 절차</div>
@@ -46,7 +46,7 @@
 <div class="flow-stage"><span class="flow-number">01</span><strong>준비</strong><ul><li>서버 설정</li><li>CLI 설치</li></ul></div>
 <div class="flow-stage"><span class="flow-number">02</span><strong>실행</strong><ul><li>노드 실행</li><li>블록체인 동기화</li></ul></div>
 <div class="flow-stage"><span class="flow-number">03</span><strong>등록</strong><ul><li>지갑 주소</li><li>등록 명령어</li><li>스테이킹 거래</li></ul></div>
-<div class="flow-stage"><span class="flow-number">04</span><strong>확인</strong><ul><li>공개 키 확인</li><li>서비스 노드 키 백업</li><li>탐색기에서 확인</li></ul></div>
+<div class="flow-stage"><span class="flow-number">04</span><strong>확인</strong><ul><li>공개 키 확인</li><li>서비스 노드 개인 키 백업</li><li>블록 탐색기에서 확인</li></ul></div>
 </div>
 </aside>
 </section>
@@ -61,40 +61,40 @@
 <a class="toc-link" href="#start-service-node">노드 실행</a>
 <a class="toc-link" href="#service-node-registration">노드 등록</a>
 <a class="toc-link" href="#status-and-public-key">상태 확인</a>
-<a class="toc-link" href="#node-key-backup">노드 키 백업</a>
+<a class="toc-link" href="#node-key-backup">서비스 노드 개인 키 백업</a>
 <a class="toc-link" href="#explorer-verification">블록 탐색기에서 확인</a>
 <a class="toc-link" href="#optional-systemd-service">systemd 설정(선택 사항)</a>
 </div>
-<a class="toc-link toc-major" href="#register-cli-wallet">CLI 지갑 등록</a>
+<a class="toc-link toc-major" href="#register-cli-wallet">CLI 지갑에서 노드 등록</a>
 <a class="toc-link toc-major" href="#recover-cli-wallet">CLI 지갑 복구</a>
 <a class="toc-link toc-major" href="#service-node-restart">재시작 안내</a>
-<a class="toc-link toc-major" href="#service-node-recovery-with-sn-key">서비스 노드 키로 복구</a>
+<a class="toc-link toc-major" href="#service-node-recovery-with-sn-key">개인 키로 서비스 노드 복구</a>
 </div>
 </aside>
-<div class="doc-main">
+<div class="doc-main" id="node-guide" style="scroll-margin-top:126px">
 <details class="doc-section" id="service-node-setup-staking" open="">
 <summary><div><h2>서비스 노드 설치 및 스테이킹</h2></div></summary>
 <div class="doc-body">
 <div class="content-slab step-slab" id="setup-requirements">
-<h3 data-step="Step 01">시스템 요구 사항</h3>
-<p>서비스 노드마다 별도의 서버를 사용하는 것을 권장합니다.</p>
+<h3 data-step="1단계">시스템 요구 사항</h3>
+<p>서비스 노드마다 별도의 서버를 사용하는 것이 좋습니다.</p>
 <table class="requirements-table"><thead><tr><th>항목</th><th>요구 사항</th></tr></thead><tbody>
 <tr><td>최신 Judecoin 서비스 노드 소프트웨어</td><td>최신 서비스 노드 실행 파일</td></tr>
-<tr><td>서버 운영 체제</td><td>Ubuntu 20.04 이상 또는 Debian 11 이상. 스테이킹 운영 가이드에서는 Ubuntu 20.04 또는 22.04를 권장합니다.</td></tr>
+<tr><td>서버 운영 체제</td><td>Ubuntu 20.04 이상 또는 Debian 11 이상. 스테이킹 가이드에서는 Ubuntu 20.04 또는 22.04를 권장합니다.</td></tr>
 <tr><td>저장 공간</td><td>40GB 이상. 40GB 이상의 SSD를 권장합니다.</td></tr>
 <tr><td>메모리(RAM)</td><td>4~8GB. 최소 4GB가 필요하며 8GB를 권장합니다.</td></tr>
 <tr><td>네트워크 속도</td><td>100Mbps 이상</td></tr>
 <tr><td>데이터 전송량</td><td>월 1TB 이상</td></tr>
-<tr><td>전원</td><td>대부분의 데이터 센터에서 제공하는 이중화 전원과 원격 전원 재시작 기능</td></tr>
+<tr><td>전원</td><td>전원 이중화 및 원격으로 전원을 껐다 켤 수 있는 기능(대부분의 데이터 센터에서 지원)</td></tr>
 </tbody></table>
 <p>필수 포트</p>
 <ul><li><code translate="no">22</code>: SSH 원격 접속</li><li><code translate="no">16060</code>: 블록체인 동기화</li><li><code translate="no">16063</code>: 서비스 노드 간 통신</li></ul>
-<p>아래 절차는 원격 서버 설정을 마치고 바로 사용할 수 있는 상태를 기준으로 합니다.</p>
+<p>원격 서버 설정을 마치고 바로 사용할 수 있는 상태에서 아래 절차를 진행하세요.</p>
 </div>
 <div class="content-slab step-slab" id="install-judecoin-cli">
-<h3 data-step="Step 02">Judecoin CLI 설치</h3>
+<h3 data-step="2단계">Judecoin CLI 설치</h3>
 <p>서버 터미널에서 다음 명령어를 실행하세요.</p>
-<p class="version-note">이 가이드에서는 GitHub에 공식 배포된 Judecoin CLI <code translate="no">v4.1.0</code> 버전을 사용합니다. 서비스 노드를 실행하거나 등록, 재시작, 복구할 때 또는 공인 IP 주소를 변경할 때 동일한 버전의 패키지를 사용하세요.</p>
+<p class="version-note">이 가이드에서는 GitHub에 공식 배포된 Judecoin CLI <code translate="no">v4.1.0</code> 패키지를 사용합니다. 서비스 노드 실행, 등록, 재시작, 복구 및 공인 IP 주소 변경 시에도 같은 버전의 패키지를 사용하세요.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">sudo apt update
 sudo apt install wget tar bzip2 curl -y
 wget https://github.com/Judecoin/judecoin/releases/download/v4.1.0/judecoin-linux-x64-v4.1.0.tar.bz2
@@ -104,77 +104,77 @@ cd judecoin-x86_64-linux-gnu-v4.1.0
 <p>표시된 CLI 버전이 다운로드한 버전과 일치하는지 확인하세요.</p>
 </div>
 <div class="content-slab step-slab" id="start-service-node">
-<h3 data-step="Step 03">서비스 노드 실행</h3>
-<p>서버에서 다음 명령어를 실행하세요. 서버의 공인 IP 주소를 자동으로 확인하고 백그라운드에서 노드를 실행합니다.</p>
+<h3 data-step="3단계">서비스 노드 실행</h3>
+<p>서버에서 다음 명령어를 실행하면 공인 IP 주소를 자동으로 확인하고 노드를 백그라운드에서 시작합니다.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">SERVER_PUBLIC_IP=$(curl -4 -fsS https://ifconfig.me)
 ./judecoind --service-node --service-node-public-ip "$SERVER_PUBLIC_IP" --no-zmq --detach</code></pre></div>
 <p>공인 IP 주소를 직접 지정하려면 다음 명령어를 사용하세요.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind --service-node --service-node-public-ip &lt;YOUR_SERVER_PUBLIC_IP&gt; --no-zmq --detach</code></pre></div>
 <p>명령어에서 <code translate="no">&lt;YOUR_SERVER_PUBLIC_IP&gt;</code> 부분을 서버의 공인 IP 주소로 바꾸세요.</p>
-<p class="version-note">명령어 변경 안내 · 앞으로 서비스 노드를 등록, 재시작, 복구하거나 공인 IP 주소를 변경할 때는 최신 CLI 버전을 사용하세요. 데몬을 재시작할 때는 <code translate="no">--service-node-public-ip</code> 옵션의 값을 명시하세요.</p>
-<p>아래 명령어로 노드 실행 및 동기화 상태를 확인하세요.</p>
+<p class="version-note">서비스 노드를 등록하거나 재시작·복구할 때, 또는 공인 IP 주소를 변경할 때는 최신 CLI 버전을 사용하세요. 데몬을 재시작할 때는 <code translate="no">--service-node-public-ip</code> 옵션에 공인 IP 주소를 명시하세요.</p>
+<p>다음 명령어로 노드가 실행 중인지, 동기화가 얼마나 진행됐는지 확인하세요.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind status</code></pre></div>
-<p>블록체인 동기화가 완료된 후 등록을 진행하세요.</p>
+<p>블록체인 동기화가 끝난 뒤에 노드를 등록하세요.</p>
 </div>
 <div class="content-slab step-slab" id="service-node-registration">
-<h3 data-step="Step 04">서비스 노드 등록</h3>
-<p>단독 서비스 노드와 공유 서비스 노드 중 하나를 선택하세요. 어느 방식이든 데몬이 생성한 등록 명령어를 CLI 지갑에서 실행해야 합니다.</p>
+<h3 data-step="4단계">서비스 노드 등록</h3>
+<p>서비스 노드는 단독 또는 공유 방식으로 등록할 수 있습니다. 어느 경우든 데몬이 생성한 등록 명령어를 CLI 지갑에서 실행해야 합니다.</p>
 <div class="registration-paths"><section class="registration-path service-path"><h4>단독 서비스 노드</h4>
-<p>혼자서 전액을 예치해 서비스 노드를 운영하려면 다음 조건을 충족해야 합니다.</p>
-<ul><li>서비스 노드에서 최신 버전의 Judecoin 데몬이 실행 중이며 동기화가 완료된 상태여야 합니다.</li><li>Judecoin 지갑에 최소 <code translate="no">23600 JUDE</code> 이상을 보유해야 서비스 노드를 등록할 수 있습니다.</li></ul>
+<p>필요한 JUDE 전액을 직접 스테이킹해 단독 서비스 노드를 운영하려면 다음 요건을 충족해야 합니다.</p>
+<ul><li>서비스 노드에서 최신 버전의 Judecoin 데몬이 실행 중이고 블록체인 동기화가 완료된 상태여야 합니다.</li><li>등록에 필요한 JUDE를 스테이킹할 수 있도록 Judecoin 지갑에 <code translate="no">23600 JUDE</code> 이상을 보유해야 합니다.</li></ul>
 <p>서비스 노드를 실행 중인 가상 사설 서버(VPS)에 로그인한 후 다음 명령어를 실행하세요.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind prepare_registration</code></pre></div>
-<p>데몬이 현재 필요한 예치금을 표시하고 전액을 직접 예치할지 묻습니다. 단독으로 운영하려면 <code translate="no">y</code> 입력 후 Enter 키를 누르세요.</p>
-<p>운영자의 Judecoin 주소를 묻는 메시지가 나타납니다. 지갑의 기본 주소를 붙여 넣고 Enter 키를 누른 후 정보를 확인하세요. 데몬이 다음과 비슷한 명령어를 출력합니다.</p>
+<p>데몬이 현재 스테이킹에 필요한 JUDE 수량을 표시하고 전액을 직접 스테이킹할지 묻습니다. 단독으로 운영하려면 <code translate="no">y</code>를 입력하고 Enter 키를 누르세요.</p>
+<p>데몬이 노드 운영자의 Judecoin 주소를 요청합니다. 지갑의 기본 주소를 붙여 넣고 Enter 키를 누른 뒤 입력한 정보를 확인하세요. 데몬이 다음과 비슷한 명령어를 출력합니다.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>예시</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">register_service_node &lt;ARGUMENTS_FROM_PREPARE_REGISTRATION&gt;</code></pre></div>
-<p>중요 · 위 예시를 복사하지 말고 반드시 본인의 데몬이 출력한 명령어를 사용하세요.</p>
+<p>위 명령어는 예시입니다. 반드시 본인의 서버에서 실행 중인 데몬이 출력한 명령어를 사용하세요.</p>
 </section><section class="registration-path shared-path"><h4>공유 서비스 노드</h4>
-<p>서비스 노드에 필요한 총예치금은 <code translate="no">23600 JUDE</code>로 고정되어 있습니다. 노드당 예치 횟수는 최대 <code translate="no">9</code> 회입니다. 따라서 한 번에 예치해야 하는 최소 금액은 다음과 같습니다.</p>
+<p>서비스 노드 하나에 필요한 스테이킹 수량은 <code translate="no">23600 JUDE</code>로 고정되어 있습니다. 노드 하나에 허용되는 스테이킹 건수는 최대 <code translate="no">9</code>건입니다. 건당 최소 스테이킹 수량은 다음과 같이 계산합니다.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">&lt;Remaining Staking Requirement&gt; ÷ &lt;Number of Remaining Contributors&gt;</code></pre></div>
-<p>특정 참여자의 몫을 미리 배정할 때는 노드 관리자가 각 배정액이 최소 예치 요건을 충족하는지 확인해야 합니다. 각 참여자는 배정받은 금액만 예치하면 됩니다.</p>
+<p>특정 참여자에게 스테이킹 수량을 미리 배정할 때는 각 배정량이 건당 최소 수량 이상인지 확인하세요. 참여자는 본인에게 배정된 수량만큼 스테이킹하면 됩니다.</p>
 <div class="registration-subflow"><section class="registration-substep"><h5>공유 서비스 노드 운영자</h5>
-<p>운영자는 공유 서비스 노드가 설치된 서버를 운영하고 관리합니다. 운영자에게 필요한 사항은 다음과 같습니다.</p>
-<ul><li>동기화를 마친 최신 데몬이 실행 중인 서버. 대상 프로세스명은 다음과 같습니다. <code translate="no">judecoind</code>.</li><li>Judecoin 지갑에 최소 <code translate="no">5900 JUDE</code> 이상을 보유해야 운영자의 최소 예치 요건을 충족합니다.</li><li>운영자 외에 참여자 1~9명이 필요합니다. 각 참여자는 배정된 금액 이상의 JUDE를 CLI 또는 GUI 지갑에 보유해야 합니다.</li><li>특정 참여자의 몫을 미리 배정하려면 해당 참여자별 지갑 주소와 예치 예정 금액이 필요합니다.</li></ul>
+<p>공유 서비스 노드 운영자는 노드가 실행되는 서버를 관리합니다. 공유 서비스 노드를 운영하려면 다음 요건을 갖춰야 합니다.</p>
+<ul><li>서버에서 최신 버전의 <code translate="no">judecoind</code> 데몬이 실행 중이고 동기화가 완료된 상태여야 합니다.</li><li>노드 운영자는 본인의 최소 스테이킹 수량을 충족할 수 있도록 Judecoin 지갑에 <code translate="no">5900 JUDE</code> 이상을 보유해야 합니다.</li><li>참여자 1~9명은 각자 Judecoin CLI 지갑이나 GUI 지갑에 본인이 스테이킹할 만큼의 JUDE를 보유해야 합니다.</li><li>특정 참여자의 몫을 미리 배정하려면 각 참여자의 지갑 주소와 스테이킹할 JUDE 수량이 필요합니다.</li></ul>
 </section><section class="registration-substep"><h5>공유 서비스 노드 준비</h5>
 <p>서비스 노드를 실행 중인 가상 사설 서버(VPS)에 로그인한 후 다음 명령어를 실행하세요.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind prepare_registration</code></pre></div>
-<p><code translate="no">judecoind</code> 데몬이 전액을 직접 예치할지 묻습니다. 공유 서비스 노드를 운영하려면 <code translate="no">n</code> 입력 후 Enter 키를 누르세요.</p>
-<p>다음으로 <code translate="no">judecoind</code> 데몬이 운영 수수료를 묻습니다. 최솟값과 최댓값은 각각 <code translate="no">0</code> 및 <code translate="no">100</code>입니다. 수수료는 참여자에게 보상을 분배하기 전에 운영자가 먼저 받는 비율(%)입니다.</p>
-<p>예를 들어 운영자를 포함한 4명이 각각 25%씩 예치하고 운영 수수료가 10%라면, 운영자가 먼저 전체 보상의 10%를 받습니다. 남은 90%는 운영자와 나머지 참여자 3명이 똑같이 나눠 받습니다.</p>
-<p>터미널에 운영자의 최소 예치금이 표시되면 직접 예치할 JUDE 금액을 입력하세요. 이후 특정 참여자에게 남은 몫을 미리 배정하거나 누구나 참여할 수 있도록 열어 둘 수 있습니다.</p>
+<p><code translate="no">judecoind</code> 데몬이 전액을 직접 스테이킹할지 묻습니다. 공유 서비스 노드를 운영하려면 <code translate="no">n</code>을 입력하고 Enter 키를 누르세요.</p>
+<p>다음으로 <code translate="no">judecoind</code> 데몬이 운영 수수료율을 묻습니다. 입력할 수 있는 값은 <code translate="no">0</code> 이상 <code translate="no">100</code> 이하입니다. 운영 수수료율은 전체 보상을 나누기 전에 운영자가 수수료로 먼저 받는 비율(%)입니다.</p>
+<p>예를 들어 운영자를 포함한 4명이 각각 총수량의 25%씩 스테이킹했고 운영 수수료율은 10%라고 가정해 보겠습니다. 운영자는 전체 보상의 10%를 수수료로 먼저 받습니다. 나머지 90%는 운영자와 다른 참여자 3명이 똑같이 나눠 받습니다.</p>
+<p>터미널에 노드 운영자가 스테이킹해야 하는 최소 수량이 표시되면 직접 스테이킹할 JUDE 수량을 입력하세요. 그런 다음 남은 수량을 특정 참여자에게 미리 배정하거나 누구나 참여할 수 있도록 열어 둘 수 있습니다.</p>
 </section><section class="registration-substep"><h5>참여자 사전 지정</h5>
-<p>특정 참여자에게 미리 배정하려면 메시지가 나타날 때 <code translate="no">y</code> 입력 후 Enter 키를 누르세요. 본인을 제외한 지정 참여자 수를 입력하세요. 데몬이 운영자 주소, 각 참여자의 JUDE 예치 금액과 지갑 주소를 차례로 요청합니다.</p>
-<p>필요한 총예치금 중 일부만 미리 배정하고 나머지는 다른 참여자에게 개방할 수도 있습니다.</p>
-<p>입력한 정보가 요약되어 표시됩니다. 모든 내용이 정확한지 확인한 후에만 승인하세요.</p>
-</section><section class="registration-substep"><h5>공개 모집</h5>
-<p>다른 참여자에게 예치 기회를 열어 두려면 사전 지정 여부를 묻는 메시지에 <code translate="no">n</code> 입력 후 Enter 키를 누르세요. 운영자 주소를 입력하면 다른 참여자가 채워야 할 잔여 금액이 표시됩니다. 정보가 정확하면 <code translate="no">y</code> 입력 후 Enter 키를 누르세요.</p>
+<p>참여자를 미리 지정할지 묻는 메시지가 나타나면 <code translate="no">y</code>를 입력하고 Enter 키를 누르세요. 본인을 제외한 사전 지정 참여자 수를 입력합니다. 이어서 데몬의 안내에 따라 운영자의 주소와 각 참여자의 스테이킹 수량 및 지갑 주소를 입력하세요.</p>
+<p>스테이킹에 필요한 전체 수량 중 일부만 특정 참여자에게 미리 배정하고 나머지는 다른 참여자에게 개방할 수도 있습니다.</p>
+<p>입력한 정보가 요약되어 표시됩니다. 모든 내용이 정확한지 확인한 뒤에만 승인하세요.</p>
+</section><section class="registration-substep"><h5>누구나 참여할 수 있도록 설정</h5>
+<p>참여자를 미리 지정할지 묻는 메시지가 나타나면 <code translate="no">n</code>을 입력하고 Enter 키를 누르세요. 운영자의 주소를 입력하면 다른 참여자가 스테이킹할 수 있는 잔여 수량이 표시됩니다. 정보가 정확하면 <code translate="no">y</code>를 입력하고 Enter 키를 누르세요.</p>
 </section><section class="registration-substep"><h5>공유 서비스 노드 등록</h5>
-<p>사전 지정과 공개 모집 중 어떤 방식을 선택하든 데몬이 다음과 비슷한 명령어를 출력합니다.</p>
+<p>참여자를 미리 지정하든 누구나 참여할 수 있도록 설정하든 데몬은 다음과 비슷한 명령어를 출력합니다.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>예시</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">register_service_node &lt;ARGUMENTS_FROM_PREPARE_REGISTRATION&gt;</code></pre></div>
-<p>중요 · 위 예시를 복사하지 말고 반드시 본인의 데몬이 출력한 명령어를 사용하세요.</p>
-<p>데몬이 출력한 명령어 한 줄 전체를 복사해 보관하세요. 이 명령어는 Judecoin CLI 지갑에서 실행해야 합니다. 서비스 노드를 등록한 시점부터 2주 이내에 <code translate="no">register_service_node</code> 명령어를 실행해야 하며 가능한 한 빨리 진행하는 것이 좋습니다.</p>
-</section><section class="registration-substep"><h5>공유 서비스 노드 참여자의 스테이킹</h5>
-<p>서비스 노드 등록이 접수되면 노드 공개 키와 각 참여자가 예치해야 할 JUDE 금액을 전달하세요. 모든 참여자가 예치를 마치면 노드가 활성화되고 보상 자격을 얻습니다.</p>
-<p>참여자는 운영자에게 받은 공개 키와 배정 금액을 확인한 후 공유 서비스 노드에 예치하세요.</p>
+<p>위 명령어는 예시입니다. 반드시 본인의 서버에서 실행 중인 데몬이 출력한 명령어를 사용하세요.</p>
+<p>데몬이 출력한 명령어 한 줄 전체를 복사해 보관하세요. 등록 기한은 2주입니다. 기한 내에 Judecoin CLI 지갑에서 <code translate="no">register_service_node</code> 명령어를 실행하세요. 가급적 빨리 실행하는 것이 좋습니다.</p>
+</section><section class="registration-substep"><h5>공유 서비스 노드 참여자의 스테이킹 방법</h5>
+<p>등록 정보를 받으면 각 참여자에게 서비스 노드의 공개 키와 본인이 스테이킹해야 할 JUDE 수량을 알려 주세요. 모든 참여자가 스테이킹을 마치면 노드가 활성화되고 보상을 받을 자격을 얻습니다.</p>
+<p>참여자는 스테이킹 거래를 제출하기 전에 서비스 노드 공개 키와 스테이킹할 수량이 운영자에게 받은 정보와 일치하는지 확인하세요.</p>
 </section></div></section></div></div>
 <div class="content-slab step-slab" id="status-and-public-key">
-<h3 data-step="Step 05">공개 키 및 상태 확인</h3>
-<p>단독 노드에 예치를 마쳤거나 공유 노드 참여자 전원이 예치를 마쳤다면, 네트워크의 운영 중인 서비스 노드 목록에 공개 키가 있는지 확인하세요. 노드가 정상 작동하고 네트워크에 등록되어 보상 자격이 있는지 확인할 수 있습니다.</p>
+<h3 data-step="5단계">공개 키 및 상태 확인</h3>
+<p>단독이든 공유 방식이든 필요한 수량을 모두 스테이킹한 뒤에는 네트워크의 활성 서비스 노드 목록에서 해당 노드의 공개 키를 찾으세요. 목록에 공개 키가 있으면 네트워크가 해당 노드를 보상 자격이 있는 활성 노드로 인식한다는 뜻입니다.</p><p>노드가 온라인 상태인지, 블록 높이가 네트워크의 블록 높이와 일치하는지, 다른 노드에서 접속할 수 있는지 확인하세요. 프로세스가 실행 중이라는 사실만으로는 이 세 가지를 확인할 수 없습니다.</p>
 <p>서비스 노드가 실행 중인 VPS에 접속해 다음 명령어로 공개 키를 확인하세요.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind print_sn_key</code></pre></div>
 <p>아래 명령어로 서비스 노드 상태를 확인하세요.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind print_sn_status</code></pre></div>
-<p>영문자와 숫자로 이루어진 긴 문자열이 출력됩니다. 이 공개 키로 등록되어 운영 중인 서비스 노드 목록에서 내 노드를 찾을 수 있습니다.</p>
+<p>공개 키는 영문자와 숫자로 이루어진 긴 문자열로 표시됩니다. 등록을 마치고 운영 중인 서비스 노드 목록에서 이 공개 키로 본인의 노드를 찾을 수 있습니다.</p>
 </div>
 <div class="content-slab step-slab" id="node-key-backup">
-<h3 data-step="Step 06">서비스 노드 키 백업</h3>
-<p>아래 명령어로 서비스 노드 개인 키를 백업하세요.</p>
-<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoin-sn-keys show "$HOME/.bitjudecoin/key_ed25519"</code></pre></div><p>이 백업 명령어는 현재 운영 체제 사용자 계정의 기본 데이터 디렉터리를 사용합니다. 데몬 <code translate="no">judecoind</code> 실행 시 별도의 옵션 <code translate="no">data-dir</code>을 지정했다면 명령어를 실행하기 전에 실제 노드 데이터 디렉터리로 경로를 바꾸세요.</p>
-<p>이 단계는 매우 중요합니다. 서비스 노드마다 고유한 개인 키가 있습니다. 서버가 손상되거나 분실된 경우 또는 재설치나 이전 시 기존 노드의 신원을 복구하려면 이 키가 필요할 수 있습니다.</p>
-<p>키를 백업하지 않으면 기존 노드의 신원을 복구할 수 없어 새로 등록해야 할 수 있습니다.</p>
+<h3 data-step="6단계">서비스 노드 개인 키 백업</h3>
+<p>다른 사람이 화면을 볼 수 없는 환경에서 터미널에 서비스 노드 개인 키를 표시하세요. 개인 키는 암호화해 오프라인으로 보관하고, 출력 내용은 누구와도 공유하지 마세요.</p>
+<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoin-sn-keys show "$HOME/.bitjudecoin/key_ed25519"</code></pre></div><p>이 명령어는 현재 사용자의 기본 데이터 디렉터리에서 키를 읽습니다. <code translate="no">judecoind</code> 데몬을 실행할 때 <code translate="no">data-dir</code> 옵션으로 다른 경로를 지정했다면 명령어를 실행하기 전에 위 경로를 노드의 실제 데이터 디렉터리 경로로 바꾸세요.</p>
+<p>각 서비스 노드에는 노드를 식별하는 고유한 개인 키가 있습니다. 서버를 분실했거나 서버가 손상된 경우, 또는 서버를 재설치하거나 다른 서버로 이전할 때 기존 노드의 식별 정보를 복구하려면 이 키가 필요할 수 있습니다.</p>
+<p>개인 키를 백업하지 않으면 기존 노드의 식별 정보를 복구하지 못해 서비스 노드를 다시 등록해야 할 수 있습니다.</p>
 </div>
 <div class="content-slab step-slab" id="explorer-verification">
-<h3 data-step="Step 07">블록 탐색기에서 확인</h3>
+<h3 data-step="7단계">블록 탐색기에서 확인</h3>
 <p>블록 탐색기를 열고 서비스 노드 공개 키를 검색하세요.</p>
 <p>노드가 검색되면 서비스 노드 등록이 완료된 것입니다.</p>
 </div>
@@ -213,7 +213,7 @@ log-level=0
 no-zmq=1
 service-node=1
 service-node-public-ip=YOUR_SERVER_PUBLIC_IP</code></pre></div>
-<h4>실행 <code translate="no">judecoin-node.service</code></h4>
+<h4>서비스 시작 · <code translate="no">judecoin-node.service</code></h4>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">sudo cp judecoin-node.service /etc/systemd/system/judecoin-node.service
 sudo systemctl daemon-reload
 sudo systemctl enable judecoin-node.service
@@ -221,25 +221,25 @@ sudo systemctl start judecoin-node</code></pre></div>
 </div>
 </div>
 </details>
-<details class="doc-section" id="register-cli-wallet"><summary><div><h2>CLI 지갑 등록</h2></div></summary><div class="doc-body"><div class="content-slab" id="register-cli-wallet-content">
+<details class="doc-section" id="register-cli-wallet"><summary><div><h2>CLI 지갑에서 노드 등록</h2></div></summary><div class="doc-body"><div class="content-slab" id="register-cli-wallet-content">
 <p>CLI 지갑에서 지갑 주소와 잔액을 확인한 다음 서비스 노드가 생성한 등록 명령어를 실행하세요.</p>
 <div class="os-grid">
 <div class="os-card" id="linux-cli-wallet-registration">
-<h4>Linux에서 CLI 지갑 등록</h4>
-<p>Judecoin CLI의 압축을 푼 디렉터리에서 데몬이 실행 중이며 동기화가 완료되었는지 확인하세요. 같은 디렉터리에서 새 터미널을 열고 CLI 지갑을 실행하세요.</p>
+<h4>Linux에서 CLI 지갑으로 노드 등록</h4>
+<p>Judecoin CLI의 압축을 푼 디렉터리로 이동하세요. 데몬이 실행 중이 아니면 다음 명령어로 데몬을 시작하고 동기화가 끝날 때까지 기다리세요.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">cd judecoin-x86_64-linux-gnu-v4.1.0
-./judecoind</code></pre></div><p>같은 폴더에서 새 터미널을 여세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">cd judecoin-x86_64-linux-gnu-v4.1.0
-./judecoin-wallet-cli</code></pre></div><p>언어 선택 화면이 올바르게 표시되지 않으면 다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoin-wallet-cli --use-english-language-names</code></pre></div><p>서비스 노드를 등록하려면 지갑에서 다음 명령어를 사용하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">address
+./judecoind</code></pre></div><p>같은 폴더에서 터미널을 하나 더 열고 CLI 지갑을 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">cd judecoin-x86_64-linux-gnu-v4.1.0
+./judecoin-wallet-cli</code></pre></div><p>언어 선택 화면이 올바르게 표시되지 않으면 다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoin-wallet-cli --use-english-language-names</code></pre></div><p>지갑 주소를 확인하고 지갑 데이터를 새로 고친 다음 잔액을 확인하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">address
 refresh
-balance</code></pre></div><p>등록 명령어를 생성할 때 사용한 명령어는 <code translate="no">prepare_registration</code>입니다. 생성된 등록 명령어 전체를 붙여 넣고 다음과 같이 확인하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">register_service_node xxxxxxxxxxxxx
+balance</code></pre></div><p>앞서 <code translate="no">prepare_registration</code>으로 생성한 등록 명령어 전체를 붙여 넣고 다음과 같이 등록을 승인하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">register_service_node xxxxxxxxxxxxx
 Y
 exit</code></pre></div></div>
 <div class="os-card" id="windows-cli-wallet-registration">
-<h4>Windows에서 CLI 지갑 등록</h4>
-<p>압축을 푼 Judecoin 폴더를 여세요. 데몬을 먼저 실행한 다음 같은 폴더에서 터미널을 열어 지갑 작업을 진행하세요.</p>
-<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">.\judecoind.exe</code></pre></div><p>압축을 푼 같은 폴더에서 새 터미널을 여세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe</code></pre></div><p>언어 선택 화면이 올바르게 표시되지 않으면 다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe --use-english-language-names</code></pre></div><p>서비스 노드를 등록하려면 지갑에서 다음 명령어를 사용하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">address
+<h4>Windows에서 CLI 지갑으로 노드 등록</h4>
+<p>Judecoin의 압축을 푼 폴더에서 터미널을 여세요. 데몬이 실행 중이 아니면 데몬을 시작하고 동기화가 끝날 때까지 기다리세요.</p>
+<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">.\judecoind.exe</code></pre></div><p>같은 폴더에서 터미널을 하나 더 열고 CLI 지갑을 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe</code></pre></div><p>언어 선택 화면이 올바르게 표시되지 않으면 다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe --use-english-language-names</code></pre></div><p>지갑 주소를 확인하고 지갑 데이터를 새로 고친 다음 잔액을 확인하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">address
 refresh
-balance</code></pre></div><p>등록 명령어를 생성할 때 사용한 명령어는 <code translate="no">prepare_registration</code>입니다. 생성된 등록 명령어 전체를 붙여 넣고 다음과 같이 확인하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">register_service_node xxxxxxxxxxxxx
+balance</code></pre></div><p>앞서 <code translate="no">prepare_registration</code>으로 생성한 등록 명령어 전체를 붙여 넣고 다음과 같이 등록을 승인하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">register_service_node xxxxxxxxxxxxx
 Y
 exit</code></pre></div></div>
 </div>
@@ -249,16 +249,16 @@ exit</code></pre></div></div>
 <div class="os-grid">
 <div class="os-card" id="linux-cli-wallet-recovery">
 <h4>Linux에서 CLI 지갑 복구</h4>
-<p>데몬을 실행한 후 새 터미널에서 기존 25개 단어로 된 복구 문구로 지갑을 복구하세요.</p>
+<p>데몬을 실행한 뒤 새 터미널을 열어 기존 시드 문구(25개 단어)로 지갑을 복구하세요.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">cd judecoin-x86_64-linux-gnu-v4.1.0
-./judecoind</code></pre></div><p>같은 폴더에서 새 터미널을 열고 다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoin-wallet-cli --restore-deterministic-wallet --use-english-language-names</code></pre></div><ol class="compact-steps"><li>지갑 이름을 입력하세요.</li><li>기존 복구 문구의 단어 25개를 정확한 순서대로 입력하세요.</li><li>시드 오프셋 암호 문구를 사용했다면 입력하세요. 사용하지 않았다면 Enter 키를 누르세요.</li><li>새 지갑 비밀번호를 설정하세요.</li><li>복구한 지갑의 주소가 올바른지 확인하세요.</li><li>복구 시작 블록 높이를 모르면 기본값을 사용하세요.</li></ol><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">refresh
+./judecoind</code></pre></div><p>같은 폴더에서 새 터미널을 열고 다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoin-wallet-cli --restore-deterministic-wallet --use-english-language-names</code></pre></div><ol class="compact-steps"><li>지갑 이름을 입력하세요.</li><li>기존 시드 문구를 구성하는 단어 25개를 정확한 순서대로 입력하세요.</li><li>시드 오프셋용 암호 문구를 별도로 설정했다면 입력하세요. 설정하지 않았다면 Enter 키를 누르세요.</li><li>새 지갑 비밀번호를 설정하세요.</li><li>복구한 지갑의 주소가 올바른지 확인하세요.</li><li>복구 시작 블록 높이를 모르면 기본값을 사용하세요.</li></ol><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">refresh
 balance
 address
 exit</code></pre></div></div>
 <div class="os-card" id="windows-cli-wallet-recovery">
 <h4>Windows에서 CLI 지갑 복구</h4>
-<p>데몬을 먼저 실행하세요. 터미널에서 압축을 푼 폴더를 열고 기존 복구 문구의 단어 25개로 지갑을 복구하세요.</p>
-<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">.\judecoind.exe</code></pre></div><p>압축을 푼 같은 폴더에서 새 터미널을 열고 다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe --restore-deterministic-wallet --use-english-language-names</code></pre></div><ol class="compact-steps"><li>지갑 이름을 입력하세요.</li><li>기존 복구 문구의 단어 25개를 정확한 순서대로 입력하세요.</li><li>시드 오프셋 암호 문구를 사용했다면 입력하세요. 사용하지 않았다면 Enter 키를 누르세요.</li><li>새 지갑 비밀번호를 설정하세요.</li><li>복구한 지갑의 주소가 올바른지 확인하세요.</li><li>복구 시작 블록 높이를 모르면 기본값을 사용하세요.</li></ol><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">refresh
+<p>데몬을 먼저 실행하세요. 터미널에서 압축을 푼 폴더로 이동한 뒤 기존 시드 문구(25개 단어)로 지갑을 복구하세요.</p>
+<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">.\judecoind.exe</code></pre></div><p>앞서 압축을 푼 폴더에서 새 터미널을 열고 다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe --restore-deterministic-wallet --use-english-language-names</code></pre></div><ol class="compact-steps"><li>지갑 이름을 입력하세요.</li><li>기존 시드 문구를 구성하는 단어 25개를 정확한 순서대로 입력하세요.</li><li>시드 오프셋용 암호 문구를 별도로 설정했다면 입력하세요. 설정하지 않았다면 Enter 키를 누르세요.</li><li>새 지갑 비밀번호를 설정하세요.</li><li>복구한 지갑의 주소가 올바른지 확인하세요.</li><li>복구 시작 블록 높이를 모르면 기본값을 사용하세요.</li></ol><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">refresh
 balance
 address
 exit</code></pre></div></div>
@@ -266,11 +266,11 @@ exit</code></pre></div></div>
 </div></div></details><details class="doc-section" id="service-node-restart">
 <summary><div><h2>서비스 노드 재시작 안내</h2></div></summary>
 <div class="doc-body">
-<p>Judecoin 서비스 노드를 재시작하는 방법을 설명합니다.</p>
-<p>노드를 재시작하거나 업그레이드 후 다시 실행할 때, 서버 재부팅 후 노드를 다시 가동하거나 실행 상태를 재확인할 때 이 절차를 따르세요.</p>
-<p>운영자가 일관된 절차로 안전하게 노드를 재시작할 수 있습니다.</p>
+<p>다음은 Judecoin 서비스 노드를 안전하게 재시작하는 절차입니다.</p>
+<p>노드를 다시 시작하거나 업그레이드 후 재실행할 때, 서버를 재부팅한 뒤 노드를 다시 가동할 때, 노드 상태를 재확인할 때 이 절차를 따르세요.</p>
+<p>서비스 노드 운영자는 아래 순서에 따라 서버 환경과 CLI 버전, 기존 프로세스를 확인한 뒤 노드를 재시작할 수 있습니다.</p>
 <div class="content-slab" id="restart-process"><h3>Judecoin 서비스 노드 재시작 절차</h3>
-<h4><span class="inline-step">01단계</span><span>서버 환경 업데이트</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">sudo apt update
+<h4><span class="inline-step">01단계</span><span>패키지 목록 업데이트 및 필수 도구 설치</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">sudo apt update
 sudo apt install wget tar bzip2 curl -y</code></pre></div>
 <h4><span class="inline-step">02단계</span><span>Judecoin CLI 다운로드</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">wget https://github.com/Judecoin/judecoin/releases/download/v4.1.0/judecoin-linux-x64-v4.1.0.tar.bz2</code></pre></div>
 <h4><span class="inline-step">03단계</span><span>CLI 파일 압축 풀기</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">tar -jxvf judecoin-linux-x64-v4.1.0.tar.bz2</code></pre></div>
@@ -278,21 +278,21 @@ sudo apt install wget tar bzip2 curl -y</code></pre></div>
 <h4><span class="inline-step">05단계</span><span>버전 확인</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind --version</code></pre></div><p>표시된 CLI 버전이 다운로드한 버전과 일치하는지 확인하세요.</p>
 <h4><span class="inline-step">06단계</span><span>기존 judecoind 프로세스 종료</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">pkill judecoind
 sleep 5
-ps aux | grep judecoind</code></pre></div><p>결과에 <code translate="no">grep judecoind</code> 행만 보인다면 일반적으로 기존 프로세스가 종료된 상태입니다.</p><p>실행 중인 데몬 프로세스만 종료됩니다. 지갑 파일, 노드 파일, 스테이킹 기록과 <code translate="no">.bitjudecoin</code> 디렉터리는 삭제되지 않습니다.</p>
+ps aux | grep judecoind</code></pre></div><p>실행 결과에 <code translate="no">grep judecoind</code> 명령어가 포함된 줄만 보이면 대개 기존 프로세스는 이미 종료된 상태입니다.</p><p>실행 중인 데몬 프로세스만 종료됩니다. 지갑 파일, 노드 파일, 스테이킹 기록과 <code translate="no">.bitjudecoin</code> 디렉터리는 삭제되지 않습니다.</p>
 <h4><span class="inline-step">07단계</span><span>서비스 노드 재시작</span></h4><p>서비스 노드를 재시작하거나 이전하기 전에 반드시 노드 개인 키를 백업했는지 확인하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">SERVER_PUBLIC_IP=$(curl -4 -fsS https://ifconfig.me)
 ./judecoind --service-node --service-node-public-ip "$SERVER_PUBLIC_IP" --no-zmq --detach</code></pre></div>
 <h4><span class="inline-step">08단계</span><span>노드 상태 확인</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind status</code></pre></div><p>블록 높이, 동기화 상태, 네트워크 연결 정보가 나타나면 노드가 재시작된 것입니다.</p><p>아직 동기화 중이라면 완료될 때까지 기다리세요. 재시작 후 동기화를 마치고 블록 탐색기에 정상적으로 표시되기까지 시간이 걸릴 수 있습니다.</p>
 </div>
 <div class="content-slab" id="restart-common-notes"><h3>유의 사항</h3>
-<ol><li>서버에 현재 CLI 버전을 이미 다운로드해 압축을 풀었다면 다시 다운로드할 필요는 없습니다. 기존 Judecoin CLI 디렉터리에서 노드를 바로 재시작할 수 있습니다.</li><li>명령어 <code translate="no">./judecoind status</code> 실행 직후 상태가 표시되지 않는다면 노드가 막 시작되어 초기화가 끝나지 않았을 수 있습니다. 1~2분 뒤 다시 확인하세요.</li><li>한참이 지나도 상태가 표시되지 않는다면 다시 시작하기 전에 <code translate="no">judecoind</code> 프로세스가 이미 실행 중인지 확인하세요. 확인 명령어는 <code translate="no">ps aux | grep judecoind</code>입니다. 필요한 경우 시작 명령어를 다시 실행한 후 상태를 재확인하세요.</li><li>노드를 재시작해도 지갑의 스테이킹 거래는 변경되지 않으며 예치금이 자동으로 잠금 해제되지도 않습니다. 재시작 전에 반드시 서비스 노드 개인 키를 백업하세요.</li><li>삭제 금지 · <code translate="no">.bitjudecoin</code> 디렉터리와 <code translate="no">key_ed25519</code> 파일을 삭제하지 마세요. 서버 접속 키, 지갑 개인 키, 복구 문구, <code translate="no">.pem</code> 파일 등 서버 접속 정보도 다른 사람에게 공개하지 마세요.</li><li>새 CLI 버전이 나오면 먼저 업그레이드 안내를 확인한 후 업데이트하고 노드를 재시작하세요.</li></ol>
-<p>위 절차에 따라 서버 재부팅이나 CLI 업그레이드 후 운영 실수를 줄이고 노드 가동을 재개하면 Judecoin 지분 증명 서비스 노드 네트워크의 장기적인 안정성에 기여할 수 있습니다.</p>
+<ol><li>서버에 현재 버전의 CLI를 이미 다운로드해 압축을 풀었다면 대부분 다시 다운로드할 필요가 없습니다. 기존 Judecoin CLI 디렉터리로 이동해 바로 노드를 재시작할 수 있습니다.</li><li>상태 확인 명령어인 <code translate="no">./judecoind status</code> 실행 직후 결과가 표시되지 않으면 노드가 아직 초기화 중일 수 있습니다. 1~2분 뒤 다시 확인하세요.</li><li>시간이 지나도 상태가 표시되지 않으면 노드를 다시 시작하기 전에 <code translate="no">judecoind</code> 프로세스가 이미 실행 중인지 확인하세요. 이때 사용할 명령어는 <code translate="no">ps aux | grep judecoind</code>입니다. 필요하면 시작 명령어를 다시 실행하고 상태를 확인하세요.</li><li>노드를 재시작해도 지갑의 스테이킹 거래는 바뀌지 않으며, 스테이킹한 JUDE의 잠금도 자동으로 풀리지 않습니다. 재시작 전에 서비스 노드 개인 키를 백업했는지 반드시 확인하세요.</li><li>서버의 <code translate="no">.bitjudecoin</code> 디렉터리와 <code translate="no">key_ed25519</code> 파일을 삭제하지 마세요. 서버 접속 키, 지갑 개인 키, 시드 문구, <code translate="no">.pem</code> 파일 및 그 밖의 서버 접속 정보는 다른 사람에게 공개하지 마세요.</li><li>새 CLI 버전이 나오면 먼저 업그레이드 안내를 확인한 후 업데이트하고 노드를 재시작하세요.</li></ol>
+<p>위 절차를 따르면 서버 재부팅이나 CLI 업그레이드 후 노드를 다시 가동할 때 실수를 줄일 수 있습니다. 이는 Judecoin의 지분 증명 네트워크를 장기간 안정적으로 운영하는 데도 도움이 됩니다.</p>
 </div>
 </div>
 </details>
 <details class="doc-section" id="service-node-ip-change">
 <summary><div><h2>서비스 노드 IP 주소 변경 안내</h2></div></summary>
 <div class="doc-section-body">
-<p>VPS 또는 서버의 공인 IP 주소가 바뀐 경우 이 절차를 따르세요. 기존 노드 개인 키의 백업을 보관하고 이전 데몬을 종료한 후 외부에서 접속할 수 있는 새 공인 IP 주소로 노드를 재시작하세요.</p>
+<p>VPS나 서버의 공인 IP 주소가 바뀌면 기존 서비스 노드 개인 키의 백업본을 안전하게 보관하고 실행 중인 데몬을 종료하세요. 그런 다음 외부에서 접속할 수 있는 새 공인 IP 주소로 노드를 재시작하세요.</p>
 <div class="content-slab" id="ip-change-process"><h3>서비스 노드 IP 주소 변경 절차</h3>
 <p>다음 명령어로 공인 IP 주소를 자동으로 확인해 노드를 실행하세요.</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">pkill judecoind
@@ -307,20 +307,20 @@ sleep 5
 ./judecoind --service-node --service-node-public-ip &lt;YOUR_NEW_SERVER_PUBLIC_IP&gt; --no-zmq --detach
 sleep 30
 ./judecoind status</code></pre></div>
-<p>명령어에서 <code translate="no">&lt;YOUR_NEW_SERVER_PUBLIC_IP&gt;</code> 부분을 새 VPS 또는 서버의 공인 IP 주소로 바꾸세요. 변경 중에는 <code translate="no">.bitjudecoin</code> 디렉터리나 <code translate="no">key_ed25519</code> 파일을 삭제하지 마세요.</p>
+<p>명령어에서 <code translate="no">&lt;YOUR_NEW_SERVER_PUBLIC_IP&gt;</code> 부분을 VPS 또는 서버의 새 공인 IP 주소로 바꾸세요. IP 주소를 변경하는 동안에는 <code translate="no">.bitjudecoin</code> 디렉터리나 <code translate="no">key_ed25519</code> 파일을 삭제하지 마세요.</p>
 </div>
 </div>
 </details>
 <details class="doc-section" id="service-node-recovery-with-sn-key">
 <summary><div><h2>서비스 노드 개인 키로 노드 복구</h2></div></summary>
 <div class="doc-body">
-<p>기존 노드 개인 키를 사용해 Judecoin 서비스 노드를 복구하는 방법입니다.</p>
-<p>기존 서버를 분실했거나 재설치, 손상, 이전 등의 이유로 더 이상 사용할 수 없지만 원래의 서비스 노드 개인 키는 보유한 경우에 해당합니다.</p>
-<p>이 절차를 따르면 운영자가 새 서버에서 기존 노드의 신원을 안전하고 일관된 방식으로 복구할 수 있습니다.</p>
-<div class="content-slab" id="recovery-principle"><h3>복구 원리</h3><p>Judecoin 서비스 노드마다 노드 신원을 증명하는 고유한 개인 키가 있습니다.</p><p>기존 서버를 분실하거나 이전할 때 원래의 개인 키를 새 서버에 복원하면 동일한 서비스 노드로 계속 운영할 수 있습니다.</p><p>핵심은 다음과 같습니다.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">Restore the original SN private key into a key file, place it at:
+<p>기존 개인 키로 Judecoin 서비스 노드를 복구하는 방법을 안내합니다.</p>
+<p>서버를 분실하거나 재설치·이전한 경우, 서버가 손상되었거나 더 이상 사용할 수 없는 경우에는 이 절차를 따르세요. 복구하려면 기존 서비스 노드의 개인 키가 필요합니다.</p>
+<p>다음 절차에 따라 새 서버에서 기존 노드의 식별 정보를 안전하게 복구할 수 있습니다.</p>
+<div class="content-slab" id="recovery-principle"><h3>복구 원리</h3><p>Judecoin 서비스 노드마다 해당 노드를 식별하는 고유한 개인 키가 있습니다.</p><p>서버를 분실했거나 다른 서버로 이전해야 할 때는 새 서버에 기존 개인 키를 복원해 원래 서비스 노드의 식별 정보를 유지할 수 있습니다.</p><p>핵심은 기존 서비스 노드 개인 키를 파일로 복원해 아래 경로에 저장하는 것입니다.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">Restore the original SN private key into a key file, place it at:
 ~/.bitjudecoin/key_ed25519</code></pre></div><p>그런 다음 복원한 키로 서비스 노드를 재시작하세요.</p></div>
-<div class="content-slab" id="recovery-process"><h3>Judecoin 서비스 노드 복구 절차</h3><p>데몬을 실행할 운영 체제 계정으로 복구 명령어를 실행하세요. 대상 프로세스명은 다음과 같습니다. <code translate="no">judecoind</code>. <code translate="no">NODE_DATA_DIR</code> 변수의 기본 경로는 해당 계정의 <code translate="no">~/.bitjudecoin</code> 디렉터리입니다. 별도의 데이터 경로 옵션인 <code translate="no">data-dir</code> 또는 systemd 서비스 계정을 사용한다면 <code translate="no">NODE_DATA_DIR</code> 값을 실제 데이터 디렉터리로 지정하고 해당 계정으로 실행하세요.</p>
-<h4><span class="inline-step">01단계</span><span>필수 도구 설치</span></h4><p>서버 터미널에 로그인한 후 다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">sudo apt update
+<div class="content-slab" id="recovery-process"><h3>Judecoin 서비스 노드 복구 절차</h3><p>아래 복구 명령어는 <code translate="no">judecoind</code> 데몬을 실행할 때 사용하는 계정으로 실행하세요. <code translate="no">NODE_DATA_DIR</code> 변수는 기본적으로 해당 계정의 <code translate="no">~/.bitjudecoin</code> 디렉터리를 가리킵니다. 별도로 <code translate="no">data-dir</code> 옵션을 설정했거나 systemd 서비스 계정을 사용하는 경우에는 <code translate="no">NODE_DATA_DIR</code> 값을 실제 데이터 디렉터리 경로로 설정하고 해당 계정으로 복구 명령어를 실행하세요.</p>
+<h4><span class="inline-step">01단계</span><span>패키지 목록 업데이트 및 필수 도구 설치</span></h4><p>서버 터미널에 로그인한 후 다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">sudo apt update
 sudo apt install wget tar bzip2 curl -y</code></pre></div>
 <h4><span class="inline-step">02단계</span><span>Judecoin CLI 다운로드</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">wget https://github.com/Judecoin/judecoin/releases/download/v4.1.0/judecoin-linux-x64-v4.1.0.tar.bz2</code></pre></div>
 <h4><span class="inline-step">03단계</span><span>CLI 파일 압축 풀기</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">tar -jxvf judecoin-linux-x64-v4.1.0.tar.bz2</code></pre></div>
@@ -328,20 +328,20 @@ sudo apt install wget tar bzip2 curl -y</code></pre></div>
 <h4><span class="inline-step">05단계</span><span>CLI 버전 확인</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind --version</code></pre></div><p>표시된 CLI 버전이 다운로드한 버전과 일치하는지 확인하세요.</p>
 <h4><span class="inline-step">06단계</span><span>기존 judecoind 프로세스 종료</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">pkill judecoind
 sleep 5
-ps aux | grep judecoind</code></pre></div><p>결과에 <code translate="no">grep judecoind</code> 행만 보인다면 일반적으로 기존 프로세스가 종료된 상태입니다.</p>
-<h4><span class="inline-step">07단계</span><span>임시 sn_key 파일 삭제</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">rm -f sn_key</code></pre></div><p>현재 디렉터리에 있는 기존 임시 <code translate="no">sn_key</code> 파일과의 충돌을 방지하는 단계입니다.</p>
+ps aux | grep judecoind</code></pre></div><p>실행 결과에 <code translate="no">grep judecoind</code> 명령어가 포함된 줄만 보이면 대개 기존 프로세스는 이미 종료된 상태입니다.</p>
+<h4><span class="inline-step">07단계</span><span>임시 sn_key 파일 삭제</span></h4><p>sn_key를 삭제하기 전에 임시 파일이 맞는지, 키를 안전하게 백업해 두었는지 확인하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">rm -f sn_key</code></pre></div><p>이 단계는 현재 디렉터리에 남아 있는 임시 <code translate="no">sn_key</code> 파일과의 충돌을 방지합니다.</p>
 <h4><span class="inline-step">08단계</span><span>서비스 노드 개인 키 복원</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoin-sn-keys restore sn_key</code></pre></div><p>기존 서비스 노드 개인 키를 입력하라는 메시지가 표시됩니다.</p>
 <h4><span class="inline-step">09단계</span><span>Judecoin 데이터 디렉터리 생성</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">NODE_DATA_DIR="$HOME/.bitjudecoin"
 mkdir -p "$NODE_DATA_DIR"</code></pre></div>
-<h4><span class="inline-step">10단계</span><span>복원한 sn_key 파일을 서비스 노드 키 경로로 복사</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">cp sn_key "$NODE_DATA_DIR/key_ed25519"</code></pre></div>
+<h4><span class="inline-step">10단계</span><span>복원한 sn_key 파일을 서비스 노드 키 경로로 복사</span></h4><p>대상 디렉터리에 key_ed25519 파일이 이미 있다면 덮어쓰기 전에 반드시 백업하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">cp sn_key "$NODE_DATA_DIR/key_ed25519"</code></pre></div>
 <h4><span class="inline-step">11단계</span><span>디렉터리와 파일 권한 설정</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">chmod 700 "$NODE_DATA_DIR"
 chmod 600 "$NODE_DATA_DIR/key_ed25519"</code></pre></div>
 <h4><span class="inline-step">12단계</span><span>서비스 노드 재시작</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">SERVER_PUBLIC_IP=$(curl -4 -fsS https://ifconfig.me)
 ./judecoind --data-dir "$NODE_DATA_DIR" --service-node --service-node-public-ip "$SERVER_PUBLIC_IP" --no-zmq --detach</code></pre></div>
 <h4><span class="inline-step">13단계</span><span>노드 초기화 대기</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">sleep 30</code></pre></div>
-<h4><span class="inline-step">14단계</span><span>노드 상태 확인</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind --data-dir "$NODE_DATA_DIR" status</code></pre></div><p>블록 높이, 동기화 상태, 네트워크 연결 정보가 표시되면 노드가 정상적으로 시작된 것입니다. 동기화 중이라면 완료될 때까지 기다리세요.</p><p>복구한 서비스 노드의 초기 상태는 다음과 같이 표시될 수 있습니다.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">not registered</code></pre></div><p>동기화가 거의 완료되면 다음과 같은 상태가 표시됩니다.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">active, proof: never</code></pre></div><p>노드가 새로운 가동 증명을 제출하면 다음과 비슷한 상태가 표시됩니다.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">active, proof: x minutes ago</code></pre></div>
+<h4><span class="inline-step">14단계</span><span>노드 상태 확인</span></h4><p>다음 명령어를 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">./judecoind --data-dir "$NODE_DATA_DIR" status</code></pre></div><p>블록 높이, 동기화 상태, 네트워크 연결 정보가 표시되면 노드가 정상적으로 시작된 것입니다. 동기화 중이라면 완료될 때까지 기다리세요.</p><p>복구한 서비스 노드의 초기 상태는 다음과 같이 표시될 수 있습니다.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">not registered</code></pre></div><p>동기화가 거의 끝나면 서비스 노드 상태가 다음과 같이 표시되어야 합니다.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">active, proof: never</code></pre></div><p>노드가 새 가동 증명(Uptime Proof)을 제출하면 상태가 다음과 비슷하게 표시됩니다.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>텍스트</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">active, proof: x minutes ago</code></pre></div>
 </div>
-<div class="content-slab" id="full-recovery-command-reference"><h3>전체 명령어 모음</h3><p>전체 명령어를 실행 순서대로 정리했습니다.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">sudo apt update
+<div class="content-slab" id="full-recovery-command-reference"><h3>전체 명령어 모음</h3><p>아래 명령어 목록은 참고용입니다. 경로를 확인하고 기존 키 파일을 백업한 다음 명령어를 하나씩 실행하세요.</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">복사</button></div><pre translate="no"><code translate="no">sudo apt update
 sudo apt install wget tar bzip2 curl -y
 wget https://github.com/Judecoin/judecoin/releases/download/v4.1.0/judecoin-linux-x64-v4.1.0.tar.bz2
 tar -jxvf judecoin-linux-x64-v4.1.0.tar.bz2
@@ -362,7 +362,7 @@ SERVER_PUBLIC_IP=$(curl -4 -fsS https://ifconfig.me)
 sleep 30
 ./judecoind --data-dir "$NODE_DATA_DIR" status
 ps aux | grep judecoind</code></pre></div></div>
-<div class="content-slab" id="recovery-common-notes"><h3>유의 사항</h3><ol><li>새 노드를 등록하는 절차와 기존 노드를 복구하는 절차는 다릅니다. 복구하면 새 서버에서 기존 서비스 노드의 신원을 그대로 사용할 수 있습니다.</li><li>반드시 원래의 서비스 노드 개인 키를 사용하세요. 새 키를 사용하면 블록체인이 별개의 노드로 인식하므로 기존 노드와 일치하지 않을 수 있습니다.</li><li>같은 개인 키를 여러 서버에서 동시에 사용하지 마세요. 새 서버에서 복구한 노드를 시작하기 전에 기존 서버의 <code translate="no">judecoind</code> 프로세스를 종료하세요.</li><li>삭제 금지 · <code translate="no">key_ed25519</code> 파일을 삭제하지 마세요. <code translate="no">key_ed25519</code> 파일은 노드의 신원을 증명하며 복원한 신원으로 노드를 운영하는 데 반드시 필요합니다.</li><li>노드 개인 키를 절대 공개하지 마세요. 키를 입수한 사람은 누구나 노드 신원의 보안을 위협할 수 있습니다.</li><li>온체인에서 노드 등록이 완전히 해제되어 예치금 반환 대기 기간에 들어간 경우 서버를 복구해도 기존 노드가 다시 활성화되지 않을 수 있습니다. 온체인 상태에 따라 반환 대기 기간이 끝나야 예치금을 돌려받을 수 있습니다.</li><li>명령어 <code translate="no">./judecoind --data-dir "$NODE_DATA_DIR" status</code> 실행 직후 상태가 표시되지 않는다면 노드가 막 시작되어 초기화가 끝나지 않았을 수 있습니다. 1~2분 뒤 다시 확인하세요.</li></ol><p>위 절차를 따르면 원래의 개인 키를 보유하고 있을 때 Judecoin 서비스 노드를 복구할 수 있습니다.</p><p>정해진 복구 절차는 운영 실수를 줄이고 기존 노드의 신원을 복원하며 Judecoin 지분 증명 서비스 노드 네트워크의 장기적인 안정성을 유지하는 데 도움이 됩니다.</p></div>
+<div class="content-slab" id="recovery-common-notes"><h3>유의 사항</h3><ol><li>새 노드를 등록할 필요 없이 기존 노드의 식별 정보를 그대로 유지하면서 새 서버에서 서비스 노드를 복구하는 절차입니다.</li><li>반드시 기존 서비스 노드의 개인 키를 사용하세요. 새 개인 키를 사용하면 네트워크가 기존 노드와 다른 노드로 인식합니다.</li><li>같은 서비스 노드 개인 키를 여러 서버에서 동시에 사용하지 마세요. 새 서버에서 복구한 노드를 실행하기 전에 기존 서버의 <code translate="no">judecoind</code> 프로세스를 종료하세요.</li><li>복원한 <code translate="no">key_ed25519</code> 파일을 삭제하지 마세요. <code translate="no">key_ed25519</code> 파일에는 서비스 노드의 식별 정보가 담겨 있습니다. 기존 노드로 계속 운영하려면 이 파일이 반드시 필요합니다.</li><li>서비스 노드 개인 키는 누구에게도 공개하지 마세요. 키가 유출되면 다른 사람이 해당 키로 노드 인증을 시도할 수 있습니다.</li><li>온체인에서 노드 등록이 완전히 해제되고 스테이킹 잠금 해제 대기 기간이 시작됐다면, 서버를 복구해도 기존 노드가 다시 활성화되지 않을 수 있습니다. 이 경우 온체인 상태에 따라 대기 기간이 끝나야 스테이킹한 JUDE를 다시 사용할 수 있습니다.</li><li>상태 확인 명령어인 <code translate="no">./judecoind --data-dir "$NODE_DATA_DIR" status</code> 실행 직후 결과가 표시되지 않으면 노드가 아직 초기화 중일 수 있습니다. 1~2분 뒤 다시 확인하세요.</li></ol><p>이 절차로 노드를 복구하려면 기존 서비스 노드의 개인 키가 있어야 합니다.</p><p>복구 후 서비스 노드 공개 키를 기존 기록과 대조하세요. 동기화 진행 상황과 피어 연결을 확인한 다음 블록 탐색기에서 노드 상태를 확인하세요.</p><p>위 절차를 따르면 운영 중 실수를 줄이고 새 서버에서도 기존 노드의 식별 정보를 유지할 수 있습니다. Judecoin 지분 증명 네트워크를 안정적으로 운영하는 데도 도움이 됩니다.</p></div>
 </div>
 </details>
 </div>
@@ -372,10 +372,10 @@ ps aux | grep judecoind</code></pre></div></div>
 <div class="container">
 <div class="footer-bottom-row">
 <span>© 2026 jude.org · 모든 권리 보유</span>
-<div aria-label="커뮤니티" class="footer-social" data-community-footer=""><a aria-label="GitHub — 새 탭에서 열립니다" class="social-icon" data-community-channel="github" href="https://github.com/Judecoin" title="GitHub — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1.1-2.7-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1.1A9.7 9.7 0 0 1 12 6.9c.8 0 1.6.1 2.4.3 1.9-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7.7.7 1.1 1.6 1.1 2.7 0 3.8-2.3 4.6-4.6 4.9.4.3.8 1 .8 2v2.6c0 .3.2.6.8.5A10 10 0 0 0 12 2Z"></path></svg></a><a aria-label="Discord — 새 탭에서 열립니다" class="social-icon" data-community-channel="discord" href="https://discord.gg/wcwXGJPyha" title="Discord — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#5865F2"><path d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.864-.609 1.249a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.618-1.249.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.675 4.37a.07.07 0 0 0-.032.027C.533 9.043-.32 13.575.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.631.874-1.296 1.226-1.994a.076.076 0 0 0-.041-.106 13.108 13.108 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.697.772 1.362 1.225 1.993a.076.076 0 0 0 .084.029 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.03-.03ZM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.956 2.419-2.157 2.419Zm7.975 0c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.946 2.419-2.157 2.419Z"></path></svg></a><a aria-label="Telegram — 새 탭에서 열립니다" class="social-icon" data-community-channel="telegram" href="https://t.me/JudecoinCommunity" title="Telegram — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#26A5E4"><path d="M23.91 3.79 20.3 20.84c-.27 1.21-.98 1.5-1.98.93l-5.5-4.06-2.65 2.55c-.29.3-.54.54-1.1.54l.39-5.6L19.65 5.88c.44-.39-.1-.61-.68-.22L6.38 13.58.95 11.88c-1.18-.37-1.2-1.18.25-1.75L22.44 1.94c.99-.36 1.85.23 1.47 1.85Z"></path></svg></a><a aria-label="X — 새 탭에서 열립니다" class="social-icon" data-community-channel="x" href="https://x.com/judecoin_" title="X — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.189L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.49h2.039L6.487 3.24H4.3z"></path></svg></a><a aria-label="YouTube — 새 탭에서 열립니다" class="social-icon" data-community-channel="youtube" href="https://www.youtube.com/@Judecoin-Community" title="YouTube — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#FF0033" d="M23.498 6.186a3.02 3.02 0 0 0-2.124-2.138C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.374.503A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.124 2.138c1.869.503 9.374.503 9.374.503s7.505 0 9.374-.503a3.02 3.02 0 0 0 2.124-2.138C24 15.93 24 12 24 12s0-3.93-.502-5.814Z"></path><path fill="#FFFFFF" d="M9.545 15.568 15.818 12 9.545 8.432Z"></path></svg></a><a aria-label="Facebook 방문 — 새 탭에서 열립니다" class="social-icon" data-community-channel="facebook" href="https://www.facebook.com/" title="Facebook 방문 — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.98" fill="#FFFFFF"></circle><path fill="#0866FF" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.026 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.931-1.956 1.887v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"></path></svg></a></div>
+<div aria-label="커뮤니티" class="footer-social" data-community-footer=""><a aria-label="GitHub — 새 탭에서 열립니다" class="social-icon" data-community-channel="github" href="https://github.com/Judecoin" title="GitHub — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1.1-2.7-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1.1A9.7 9.7 0 0 1 12 6.9c.8 0 1.6.1 2.4.3 1.9-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7.7.7 1.1 1.6 1.1 2.7 0 3.8-2.3 4.6-4.6 4.9.4.3.8 1 .8 2v2.6c0 .3.2.6.8.5A10 10 0 0 0 12 2Z"></path></svg></a><a aria-label="Discord — 새 탭에서 열립니다" class="social-icon" data-community-channel="discord" href="https://discord.gg/wcwXGJPyha" title="Discord — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#5865F2"><path d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.864-.609 1.249a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.618-1.249.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.675 4.37a.07.07 0 0 0-.032.027C.533 9.043-.32 13.575.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.631.874-1.296 1.226-1.994a.076.076 0 0 0-.041-.106 13.108 13.108 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.697.772 1.362 1.225 1.993a.076.076 0 0 0 .084.029 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.03-.03ZM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.956 2.419-2.157 2.419Zm7.975 0c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.946 2.419-2.157 2.419Z"></path></svg></a><a aria-label="Telegram — 새 탭에서 열립니다" class="social-icon" data-community-channel="telegram" href="https://t.me/JudecoinCommunity" title="Telegram — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#26A5E4"><path d="M23.91 3.79 20.3 20.84c-.27 1.21-.98 1.5-1.98.93l-5.5-4.06-2.65 2.55c-.29.3-.54.54-1.1.54l.39-5.6L19.65 5.88c.44-.39-.1-.61-.68-.22L6.38 13.58.95 11.88c-1.18-.37-1.2-1.18.25-1.75L22.44 1.94c.99-.36 1.85.23 1.47 1.85Z"></path></svg></a><a aria-label="X — 새 탭에서 열립니다" class="social-icon" data-community-channel="x" href="https://x.com/judecoin_" title="X — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.189L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.49h2.039L6.487 3.24H4.3z"></path></svg></a><a aria-label="YouTube — 새 탭에서 열립니다" class="social-icon" data-community-channel="youtube" href="https://www.youtube.com/@Judecoin-Community" title="YouTube — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#FF0033" d="M23.498 6.186a3.02 3.02 0 0 0-2.124-2.138C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.374.503A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.124 2.138c1.869.503 9.374.503 9.374.503s7.505 0 9.374-.503a3.02 3.02 0 0 0 2.124-2.138C24 15.93 24 12 24 12s0-3.93-.502-5.814Z"></path><path fill="#FFFFFF" d="M9.545 15.568 15.818 12 9.545 8.432Z"></path></svg></a><a aria-label="Facebook 방문 — 새 탭에서 열립니다" class="social-icon" data-community-channel="facebook" href="https://www.facebook.com/profile.php?id=100087735516612" title="Facebook 방문 — 새 탭에서 열립니다" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.98" fill="#FFFFFF"></circle><path fill="#0866FF" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.026 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.931-1.956 1.887v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"></path></svg></a></div>
 </div>
 </div>
 </footer>
 <script src="../assets/js/pages/service-nodes.js?v=20261218r3"></script>
-<script src="../assets/js/site.js?v=20261218r3"></script></body>
+<script src="../assets/js/site.js?v=20261218r7"></script></body>
 </html>

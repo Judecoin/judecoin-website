@@ -285,3 +285,17 @@
 
   setActive("current-focus");
 })();
+
+(function () {
+  function openMilestone() {
+    const item = document.getElementById(location.hash.slice(1));
+    if (!item || !item.matches('.roadmap-item')) return;
+    const details = item.closest('details');
+    if (details) details.open = true;
+    item.closest('.year-card')?.classList.add('is-visible');
+    requestAnimationFrame(() => item.scrollIntoView({block:'center',behavior:'instant'}));
+  }
+  window.addEventListener('hashchange', openMilestone);
+  if (document.readyState === 'complete') openMilestone();
+  else window.addEventListener('load', openMilestone, {once:true});
+})();

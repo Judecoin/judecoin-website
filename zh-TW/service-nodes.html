@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1" name="viewport">
 <title>服務節點 | 猶大幣</title>
-<meta content="猶大幣服務節點資訊、質押需求、節點營運參考與網路基礎設施說明。" name="description">
+<meta content="了解如何設定和註冊服務節點、參與獨立或共享質押、檢查節點狀態、備份金鑰、重新啟動節點和還原原有身分。" name="description">
 <script src="../assets/js/auto-theme.js?v=20261218r3"></script>
 <link href="../assets/css/base.css" rel="stylesheet">
 <link href="../assets/css/theme.css" rel="stylesheet">
@@ -12,25 +12,25 @@
 <link href="../assets/css/footer.css" rel="stylesheet">
 <link href="../assets/css/components.css" rel="stylesheet">
 <link href="../assets/css/pages/service-nodes.css?v=20260531-service-nav-fixed-v3" rel="stylesheet">
-<link href="../assets/css/site-complete-fixes.css?v=20260603-hero-wrap-android-final-v2" rel="stylesheet">
-<meta content="notranslate" name="google"><meta content="index, follow" name="robots"><link href="https://www.judecoin.info/zh-TW/service-nodes.html" rel="canonical"><link href="https://www.judecoin.info/service-nodes.html" hreflang="en" rel="alternate"><link href="https://www.judecoin.info/zh-CN/service-nodes.html" hreflang="zh-CN" rel="alternate"><link href="https://www.judecoin.info/zh-TW/service-nodes.html" hreflang="zh-TW" rel="alternate"><link href="https://www.judecoin.info/de/service-nodes.html" hreflang="de" rel="alternate"><link href="https://www.judecoin.info/ja/service-nodes.html" hreflang="ja" rel="alternate"><link href="https://www.judecoin.info/ko/service-nodes.html" hreflang="ko" rel="alternate"><link href="https://www.judecoin.info/it/service-nodes.html" hreflang="it" rel="alternate"><link href="https://www.judecoin.info/nl/service-nodes.html" hreflang="nl" rel="alternate"><link href="https://www.judecoin.info/ru/service-nodes.html" hreflang="ru" rel="alternate"><link href="https://www.judecoin.info/es/service-nodes.html" hreflang="es" rel="alternate"><link href="https://www.judecoin.info/service-nodes.html" hreflang="x-default" rel="alternate"><meta content="website" property="og:type"><meta content="猶大幣" property="og:site_name"><meta content="服務節點 | 猶大幣" property="og:title"><meta content="猶大幣服務節點資訊、質押需求、節點營運參考與網路基礎設施說明。" property="og:description"><meta content="https://www.judecoin.info/zh-TW/service-nodes.html" property="og:url"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" property="og:image"><meta content="zh_TW" property="og:locale"><meta content="summary_large_image" name="twitter:card"><meta content="服務節點 | 猶大幣" name="twitter:title"><meta content="猶大幣服務節點資訊、質押需求、節點營運參考與網路基礎設施說明。" name="twitter:description"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" name="twitter:image"><link href="../assets/css/community-icons.css?v=20260909-final" rel="stylesheet"></head>
+<link href="../assets/css/site-complete-fixes.css?v=20261218r10" rel="stylesheet">
+<meta content="notranslate" name="google"><meta content="index, follow" name="robots"><link href="https://www.judecoin.info/zh-TW/service-nodes.html" rel="canonical"><link href="https://www.judecoin.info/service-nodes.html" hreflang="en" rel="alternate"><link href="https://www.judecoin.info/zh-CN/service-nodes.html" hreflang="zh-CN" rel="alternate"><link href="https://www.judecoin.info/zh-TW/service-nodes.html" hreflang="zh-TW" rel="alternate"><link href="https://www.judecoin.info/de/service-nodes.html" hreflang="de" rel="alternate"><link href="https://www.judecoin.info/ja/service-nodes.html" hreflang="ja" rel="alternate"><link href="https://www.judecoin.info/ko/service-nodes.html" hreflang="ko" rel="alternate"><link href="https://www.judecoin.info/it/service-nodes.html" hreflang="it" rel="alternate"><link href="https://www.judecoin.info/nl/service-nodes.html" hreflang="nl" rel="alternate"><link href="https://www.judecoin.info/ru/service-nodes.html" hreflang="ru" rel="alternate"><link href="https://www.judecoin.info/es/service-nodes.html" hreflang="es" rel="alternate"><link href="https://www.judecoin.info/service-nodes.html" hreflang="x-default" rel="alternate"><meta content="website" property="og:type"><meta content="猶大幣" property="og:site_name"><meta content="服務節點 | 猶大幣" property="og:title"><meta content="了解如何設定和註冊服務節點、參與獨立或共享質押、檢查節點狀態、備份金鑰、重新啟動節點和還原原有身分。" property="og:description"><meta content="https://www.judecoin.info/zh-TW/service-nodes.html" property="og:url"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" property="og:image"><meta content="zh_TW" property="og:locale"><meta content="summary_large_image" name="twitter:card"><meta content="服務節點 | 猶大幣" name="twitter:title"><meta content="了解如何設定和註冊服務節點、參與獨立或共享質押、檢查節點狀態、備份金鑰、重新啟動節點和還原原有身分。" name="twitter:description"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" name="twitter:image"><link href="../assets/css/community-icons.css?v=20260909-final" rel="stylesheet"></head>
 <body class="service-nodes-body" data-i18n-mode="translated" data-selected-lang="zh-TW">
 <header class="site-header">
 <a class="logo notranslate" href="index.html" title="首頁"><span class="logo-mark"><img alt="猶大幣" src="../assets/images/judecoin-logo.png"></span><span class="logo-word">JUDECOIN</span></a>
-<nav class="nav"><div class="nav-item"><button class="nav-button" type="button">猶大幣</button><div class="dropdown"><a href="what-is-judecoin.html">什麼是猶大幣？</a><a href="why-buy-jude.html">為什麼購買 $JUDE？</a><a href="roadmap.html">路線圖</a><a href="faq.html">常見問題</a></div></div><div class="nav-item"><button class="nav-button" type="button">質押</button><div class="dropdown"><a href="how-do-I-stake-$JUDE.html">如何質押 $JUDE？</a><a aria-current="page" class="active" href="service-nodes.html">服務節點</a></div></div><div class="nav-item"><button class="nav-button" type="button">打造</button><div class="dropdown"><a href="what-can-be-built.html">可以打造什麼？</a><a href="atomic-swaps.html">原子交換</a><a href="https://www.judeblock.org/" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅰ</a><a href="https://www.judeblock.net" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅱ</a><a href="https://judeblock.io" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅲ</a></div></div><div class="nav-item"><button class="nav-button" type="button">社群</button><div class="dropdown"><a href="get-involved.html">參與專案</a><a href="who-uses-judecoin.html">誰在使用猶大幣？</a><a href="community-news.html">社群消息</a><a href="security.html">安全中心</a><a href="join-us.html">加入我們</a></div></div></nav>
+<nav class="nav"><div class="nav-item"><button class="nav-button" type="button">猶大幣</button><div class="dropdown"><a href="what-is-judecoin.html">什麼是猶大幣？</a><a href="why-buy-jude.html">為什麼購買 $JUDE？</a><a href="consensus-evolution.html">共識機制演進</a><a href="roadmap.html">路線圖</a><a href="faq.html">常見問題</a></div></div><div class="nav-item"><button class="nav-button" type="button">質押</button><div class="dropdown"><a href="how-do-I-stake-$JUDE.html">如何質押 $JUDE？</a><a aria-current="page" class="active" href="service-nodes.html">服務節點</a></div></div><div class="nav-item"><button class="nav-button" type="button">開發</button><div class="dropdown"><a href="what-can-be-built.html">可以開發哪些應用？</a><a href="atomic-swaps.html">原子交換</a><a href="https://www.judeblock.org/" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅰ</a><a href="https://www.judeblock.net" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅱ</a><a href="https://judeblock.io" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅲ</a></div></div><div class="nav-item"><button class="nav-button" type="button">社群</button><div class="dropdown"><a href="get-involved.html">參與專案</a><a href="who-uses-judecoin.html">誰在使用猶大幣？</a><a href="community-news.html">社群消息</a><a href="security.html">安全中心</a><a href="join-us.html">加入我們</a></div></div></nav>
 <div class="header-actions"><div aria-label="語言" class="lang-switch notranslate" translate="no">
 <button aria-expanded="false" aria-haspopup="true" aria-label="語言：繁體中文" class="control lang-button notranslate" translate="no" type="button">繁體中文 <span aria-hidden="true">⌃</span></button>
 <div class="lang-menu notranslate" role="menu" translate="no">
 <a class="notranslate" data-lang="en" href="../service-nodes.html" role="menuitem" translate="no">English</a>
-<a class="notranslate" data-lang="zh-CN" href="../zh-CN/service-nodes.html" role="menuitem" translate="no">简体中文</a>
-<a aria-current="true" class="active notranslate" data-lang="zh-TW" href="../zh-TW/service-nodes.html" role="menuitem" translate="no">繁體中文</a>
 <a class="notranslate" data-lang="de" href="../de/service-nodes.html" role="menuitem" translate="no">Deutsch</a>
-<a class="notranslate" data-lang="ja" href="../ja/service-nodes.html" role="menuitem" translate="no">日本語</a>
-<a class="notranslate" data-lang="ko" href="../ko/service-nodes.html" role="menuitem" translate="no">한국어</a>
+<a class="notranslate" data-lang="es" href="../es/service-nodes.html" role="menuitem" translate="no">Español</a>
 <a class="notranslate" data-lang="it" href="../it/service-nodes.html" role="menuitem" translate="no">Italiano</a>
 <a class="notranslate" data-lang="nl" href="../nl/service-nodes.html" role="menuitem" translate="no">Nederlands</a>
 <a class="notranslate" data-lang="ru" href="../ru/service-nodes.html" role="menuitem" translate="no">русский язык</a>
-<a class="notranslate" data-lang="es" href="../es/service-nodes.html" role="menuitem" translate="no">Español</a>
+<a class="notranslate" data-lang="ja" href="../ja/service-nodes.html" role="menuitem" translate="no">日本語</a>
+<a class="notranslate" data-lang="ko" href="../ko/service-nodes.html" role="menuitem" translate="no">한국어</a>
+<a class="notranslate" data-lang="zh-CN" href="../zh-CN/service-nodes.html" role="menuitem" translate="no">简体中文</a>
+<a aria-current="true" class="active notranslate" data-lang="zh-TW" href="../zh-TW/service-nodes.html" role="menuitem" translate="no">繁體中文</a>
 </div>
 </div><button aria-label="切換主題" class="control" data-theme-toggle="">☾</button><a aria-label="下載錢包" class="btn btn-primary header-download-link" href="downloads.html" title="下載錢包">下載錢包</a></div>
 </header>
@@ -38,7 +38,7 @@
 <section aria-labelledby="service-title" class="service-shell service-hero service-hero-operational">
 <div class="hero-copy hero-copy-operational">
 <h1 class="hero-title" id="service-title">服務節點</h1>
-<p>服務節點是持續運作的猶大幣網路伺服器。鎖定 23,600 JUDE 並穩定運行伺服器，即可透過質押支援猶大幣的權益證明網路，並取得領取區塊獎勵的資格。</p>
+<p>服務節點是持續連線的伺服器，執行猶大幣節點軟體，參與權益證明共識。每個節點合計須質押 23,600 JUDE。完成註冊後，符合網路規則的節點可參與區塊獎勵分配。</p>
 </div>
 <aside aria-label="基本流程" class="service-flow-card">
 <div class="flow-title">基本流程</div>
@@ -46,7 +46,7 @@
 <div class="flow-stage"><span class="flow-number">01</span><strong>設定</strong><ul><li>設定伺服器</li><li>安裝 CLI</li></ul></div>
 <div class="flow-stage"><span class="flow-number">02</span><strong>啟動</strong><ul><li>啟動節點</li><li>同步區塊鏈</li></ul></div>
 <div class="flow-stage"><span class="flow-number">03</span><strong>註冊</strong><ul><li>錢包地址</li><li>註冊指令</li><li>質押交易</li></ul></div>
-<div class="flow-stage"><span class="flow-number">04</span><strong>驗證</strong><ul><li>檢查公鑰</li><li>備份節點金鑰</li><li>透過區塊鏈瀏覽器驗證</li></ul></div>
+<div class="flow-stage"><span class="flow-number">04</span><strong>驗證</strong><ul><li>檢查公鑰</li><li>備份節點私鑰</li><li>透過區塊鏈瀏覽器驗證</li></ul></div>
 </div>
 </aside>
 </section>
@@ -61,40 +61,40 @@
 <a class="toc-link" href="#start-service-node">啟動節點</a>
 <a class="toc-link" href="#service-node-registration">節點註冊</a>
 <a class="toc-link" href="#status-and-public-key">檢查狀態</a>
-<a class="toc-link" href="#node-key-backup">備份節點金鑰</a>
+<a class="toc-link" href="#node-key-backup">備份節點私鑰</a>
 <a class="toc-link" href="#explorer-verification">透過區塊鏈瀏覽器驗證</a>
-<a class="toc-link" href="#optional-systemd-service">選用 systemd</a>
+<a class="toc-link" href="#optional-systemd-service">使用 systemd（可選）</a>
 </div>
-<a class="toc-link toc-major" href="#register-cli-wallet">透過命令列錢包註冊</a>
+<a class="toc-link toc-major" href="#register-cli-wallet">用命令列錢包註冊節點</a>
 <a class="toc-link toc-major" href="#recover-cli-wallet">還原命令列錢包</a>
 <a class="toc-link toc-major" href="#service-node-restart">重新啟動指南</a>
-<a class="toc-link toc-major" href="#service-node-recovery-with-sn-key">使用節點金鑰還原</a>
+<a class="toc-link toc-major" href="#service-node-recovery-with-sn-key">使用私鑰還原節點</a>
 </div>
 </aside>
-<div class="doc-main">
+<div class="doc-main" id="node-guide" style="scroll-margin-top:126px">
 <details class="doc-section" id="service-node-setup-staking" open="">
 <summary><div><h2>設定服務節點與質押 JUDE</h2></div></summary>
 <div class="doc-body">
 <div class="content-slab step-slab" id="setup-requirements">
-<h3 data-step="Step 01">系統需求</h3>
+<h3 data-step="步驟 01">系統需求</h3>
 <p>建議每個服務節點使用獨立的伺服器。</p>
-<table class="requirements-table"><thead><tr><th>項目</th><th>需求</th></tr></thead><tbody>
-<tr><td>最新版猶大幣服務節點軟體</td><td>最新版服務節點執行檔</td></tr>
-<tr><td>伺服器作業系統</td><td>Ubuntu 20.04 以上或 Debian 11 以上。質押操作指南建議使用 Ubuntu 20.04 或 22.04。</td></tr>
-<tr><td>儲存空間</td><td>至少 40 GB，建議使用容量 40 GB 以上的 SSD。</td></tr>
-<tr><td>記憶體</td><td>4 至 8 GB，最低需求為 4 GB，建議使用 8 GB。</td></tr>
+<table class="requirements-table"><thead><tr><th>項目</th><th>要求</th></tr></thead><tbody>
+<tr><td>節點軟體</td><td>最新版服務節點運作檔</td></tr>
+<tr><td>伺服器作業系統</td><td>Ubuntu 20.04 或更高版本，或 Debian 11 及以上版本。質押操作指南推薦使用 Ubuntu 20.04 或 22.04。</td></tr>
+<tr><td>儲存空間</td><td>至少 40 GB，建議使用容量不低於 40 GB 的 SSD。</td></tr>
+<tr><td>記憶體</td><td>4 至 8 GB，最低要求為 4 GB，建議使用 8 GB。</td></tr>
 <tr><td>網路連線</td><td>100 Mbps 以上。</td></tr>
 <tr><td>網路流量</td><td>每月至少 1 TB。</td></tr>
-<tr><td>供電</td><td>採用多數資料中心提供的備援電源，且能遠端斷電並重新供電。</td></tr>
+<tr><td>供電</td><td>建議選用配有備援電源、可遠端斷電及恢復供電的資料中心。</td></tr>
 </tbody></table>
 <p>必要連接埠</p>
 <ul><li><code translate="no">22</code>｜用於 SSH 遠端連線</li><li><code translate="no">16060</code>｜用於同步區塊鏈</li><li><code translate="no">16063</code>｜用於服務節點通訊</li></ul>
-<p>以下步驟假設你已備妥遠端伺服器，並完成基本設定。</p>
+<p>開始前，請先備妥遠端伺服器並完成基本設定。</p>
 </div>
 <div class="content-slab step-slab" id="install-judecoin-cli">
-<h3 data-step="Step 02">安裝猶大幣 CLI</h3>
+<h3 data-step="步驟 02">安裝猶大幣 CLI</h3>
 <p>開啟伺服器終端機，執行下列指令。</p>
-<p class="version-note">本指南使用猶大幣 CLI <code translate="no">v4.1.0</code> 的 GitHub 官方發布套件。啟動、註冊、重新啟動或還原服務節點，以及變更公用 IP 位址時，請使用同一個版本的套件。</p>
+<p class="version-note">本指南使用猶大幣 CLI <code translate="no">v4.1.0</code> 的 GitHub 官方發行套件。啟動、註冊、重新啟動或還原服務節點，以及變更公用 IP 位址時，請使用相同版本的套件。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">sudo apt update
 sudo apt install wget tar bzip2 curl -y
 wget https://github.com/Judecoin/judecoin/releases/download/v4.1.0/judecoin-linux-x64-v4.1.0.tar.bz2
@@ -104,7 +104,7 @@ cd judecoin-x86_64-linux-gnu-v4.1.0
 <p>確認 CLI 顯示的版本號與下載的版本一致。</p>
 </div>
 <div class="content-slab step-slab" id="start-service-node">
-<h3 data-step="Step 03">啟動服務節點</h3>
+<h3 data-step="步驟 03">啟動服務節點</h3>
 <p>在伺服器上執行下列指令，系統會自動取得伺服器的公用 IP 位址，並在背景啟動節點。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">SERVER_PUBLIC_IP=$(curl -4 -fsS https://ifconfig.me)
 ./judecoind --service-node --service-node-public-ip "$SERVER_PUBLIC_IP" --no-zmq --detach</code></pre></div>
@@ -112,74 +112,74 @@ cd judecoin-x86_64-linux-gnu-v4.1.0
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind --service-node --service-node-public-ip &lt;YOUR_SERVER_PUBLIC_IP&gt; --no-zmq --detach</code></pre></div>
 <p>請將 <code translate="no">&lt;YOUR_SERVER_PUBLIC_IP&gt;</code> 替換為伺服器的公用 IP 位址。</p>
 <p class="version-note">日後註冊、重新啟動、還原節點或變更公用 IP 位址時，請使用目前的 CLI 版本，並在重新啟動常駐程式時明確指定 <code translate="no">--service-node-public-ip</code> 的值。</p>
-<p>檢查節點的執行與同步狀態。</p>
+<p>檢查節點運作狀態和同步進度。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind status</code></pre></div>
-<p>等到區塊鏈完成同步，再繼續註冊。</p>
+<p>請先等節點完成區塊鏈同步，再繼續註冊。</p>
 </div>
 <div class="content-slab step-slab" id="service-node-registration">
-<h3 data-step="Step 04">註冊服務節點</h3>
-<p>你可以註冊獨立服務節點或共享服務節點。兩種方式都會產生註冊指令，須在命令列錢包中執行。</p>
+<h3 data-step="步驟 04">註冊服務節點</h3>
+<p>你可以自行負擔全部質押額，也可以和其他人共同出資。兩種方式都需要在命令列錢包中執行常駐程式產生的註冊指令。</p>
 <div class="registration-paths"><section class="registration-path service-path"><h4>獨立服務節點</h4>
-<p>若由你獨自負擔全部質押額，須備妥以下項目。</p>
-<ul><li>在服務節點上執行最新版且已完成同步的猶大幣常駐程式。</li><li>猶大幣錢包中至少須有 <code translate="no">23600 JUDE</code>，才能符合註冊服務節點的質押要求。</li></ul>
-<p>登入運行服務節點的 VPS，執行下列指令。</p>
+<p>如果由你獨自承擔全部質押額，請先確認以下條件。</p>
+<ul><li>服務節點正在執行最新版猶大幣常駐程式，且已完成同步。</li><li>猶大幣錢包中至少須有 <code translate="no">23600 JUDE</code>，才能符合註冊服務節點的質押要求。</li></ul>
+<p>登入執行服務節點的 VPS，執行下列指令。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind prepare_registration</code></pre></div>
 <p>常駐程式會列出目前所需的質押額，並詢問是否由你全額出資。若為獨立服務節點，請輸入 <code translate="no">y</code> 並按 Enter。</p>
-<p>常駐程式會要求提供營運者的猶大幣地址。貼上錢包主地址，按 Enter 並確認資料。程式會產生類似以下範例的指令。</p>
+<p>常駐程式會要求輸入營運者的猶大幣地址。貼上錢包主地址，按 Enter，核對資料後確認。常駐程式會產生類似下方範例的指令。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>範例</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">register_service_node &lt;ARGUMENTS_FROM_PREPARE_REGISTRATION&gt;</code></pre></div>
-<p>請務必執行自己的常駐程式所產生的指令。上方指令僅供參考。</p>
+<p>上方指令僅供參考。請執行你的服務節點實際產生的指令。</p>
 </section><section class="registration-path shared-path"><h4>共享服務節點</h4>
 <p>每個服務節點的質押總額固定為 <code translate="no">23600 JUDE</code>。每個節點最多可接受 <code translate="no">9</code> 筆出資，因此單筆最低質押額如下。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>文字</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">&lt;Remaining Staking Requirement&gt; ÷ &lt;Number of Remaining Contributors&gt;</code></pre></div>
-<p>為共享服務節點預留出資名額時，管理員須確認每筆預留金額均符合最低質押要求。出資者依預留金額質押即可。</p>
+<p>預留出資名額時，每筆預留金額都必須達到單筆最低出資額。出資者依各自的預留金額質押。</p>
 <div class="registration-subflow"><section class="registration-substep"><h5>共享服務節點營運者</h5>
-<p>營運者負責執行及維護共享節點所在的伺服器，須備妥以下項目。</p>
-<ul><li>伺服器須執行最新版且已完成同步的 <code translate="no">judecoind</code>.</li><li>猶大幣錢包中至少須有 <code translate="no">5900 JUDE</code>，才能達到營運者的最低質押要求。</li><li>另有 1 至 9 位出資者，各自使用猶大幣命令列或圖形介面錢包，並持有足以支付各自質押額的 JUDE。</li><li>若要為特定出資者預留名額，請先取得各自的錢包地址與質押金額。</li></ul>
-</section><section class="registration-substep"><h5>準備設定共享服務節點</h5>
-<p>登入運行服務節點的 VPS，執行下列指令。</p>
+<p>營運者負責管理與維護共享節點所在的伺服器。請先確認以下條件。</p>
+<ul><li>伺服器正在執行已完成同步的最新版 <code translate="no">judecoind</code>。</li><li>猶大幣錢包中至少須有 <code translate="no">5900 JUDE</code>，才能達到營運者的最低質押要求。</li><li>1 至 9 名出資者各自備妥猶大幣命令列錢包或圖形介面錢包，錢包餘額須足以負擔自己的質押額。</li><li>若要為特定出資者預留名額，請先取得各自的錢包地址與質押金額。</li></ul>
+</section><section class="registration-substep"><h5>設定共享服務節點</h5>
+<p>登入執行服務節點的 VPS，執行下列指令。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind prepare_registration</code></pre></div>
 <p><code translate="no">judecoind</code> 會詢問是否由你全額出資。設定共享服務節點時，請輸入 <code translate="no">n</code> 並按 Enter。</p>
-<p>接著， <code translate="no">judecoind</code> 會要求你設定營運費率。可輸入的數值介於 <code translate="no">0</code> 與 <code translate="no">100</code>之間，代表分配獎勵給出資者之前，營運者優先領取的百分比。</p>
-<p>假設共有 4 位出資者（含營運者），每人質押 25%，營運費率為 10%。營運者先取得節點獎勵的 10%，剩餘 90% 再由營運者與其餘 3 人平分。</p>
-<p>終端機會顯示營運者最低可預留的出資額，並詢問你要質押多少 JUDE。設定後可為特定出資者預留名額，也可開放其他人參與。</p>
+<p>接著， <code translate="no">judecoind</code> 會要求你設定營運費率。可輸入的數值介於 <code translate="no">0</code> 與 <code translate="no">100</code> 之間。分配獎勵時，營運者先按這個比例收取營運費，剩餘獎勵再由全體出資者（含營運者）依質押比例分配。</p>
+<p>例如，共有 4 名出資者（含營運者），每人質押 25%，營運費率為 10%。營運者先收取節點獎勵的 10%，剩餘 90% 由營運者與其他 3 人平分。</p>
+<p>終端機會顯示營運者的最低出資額，並詢問你打算質押多少 JUDE。輸入金額後，你可以為特定出資者預留名額，也可以開放其他人參與。</p>
 </section><section class="registration-substep"><h5>預留出資名額</h5>
-<p>如要為特定出資者預留名額，請在提示出現時輸入 <code translate="no">y</code> 並按 Enter。輸入預留名額數，不含你自己。常駐程式會要求提供營運者地址，以及每位出資者的 JUDE 金額與錢包地址。</p>
+<p>如要為特定出資者預留名額，請在提示出現時輸入 <code translate="no">y</code> 並按 Enter。輸入預留名額數，不包含自己。再依照提示輸入營運者地址，以及每位出資者的質押金額和錢包地址。</p>
 <p>你可以只為特定出資者預留部分質押額，其餘金額開放其他人參與。</p>
 <p>常駐程式會列出輸入的資料。逐一核對無誤後再確認。</p>
 </section><section class="registration-substep"><h5>開放出資名額</h5>
 <p>如要開放其他人參與，請在系統詢問是否預留名額時輸入 <code translate="no">n</code> 並按 Enter。輸入營運者地址，終端機會顯示尚需其他人出資的金額。若資料正確，請輸入 <code translate="no">y</code> 並按 Enter。</p>
 </section><section class="registration-substep"><h5>註冊共享服務節點</h5>
-<p>無論預留或開放名額，常駐程式都會產生類似下方範例的指令。</p>
+<p>無論是否預留名額，常駐程式都會產生一條類似下方範例的指令。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>範例</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">register_service_node &lt;ARGUMENTS_FROM_PREPARE_REGISTRATION&gt;</code></pre></div>
-<p>請務必執行自己的常駐程式所產生的指令。上方指令僅供參考。</p>
-<p>請完整複製並保留常駐程式產生的整行指令。必須在猶大幣命令列錢包中執行。從註冊服務節點起，你有 2 週的時間執行 <code translate="no">register_service_node</code> 指令，建議盡早完成。</p>
-</section><section class="registration-substep"><h5>以出資者身分參與共享服務節點質押</h5>
-<p>收到節點註冊資料後，請將節點公鑰及各自應質押的 JUDE 金額傳給出資者。全員完成質押後，節點即啟用並取得領取獎勵的資格。</p>
-<p>共享節點出資者的質押指南將另行提供。</p>
+<p>上方指令僅供參考。請執行你的服務節點實際產生的指令。</p>
+<p>請儲存常駐程式產生的完整指令，在 2 週的註冊期限內儘早透過猶大幣命令列錢包執行 <code translate="no">register_service_node</code> 指令。</p>
+</section><section class="registration-substep"><h5>以出資者身分參與共享質押</h5>
+<p>營運者須將節點公鑰及每人應質押的 JUDE 數量告知出資者。質押足額且網路確認註冊後，節點才會啟用並具備領取獎勵的資格。</p>
+<p>送出質押交易前，請依據營運者提供的資料，核對交易中的節點公鑰與出資金額。</p>
 </section></div></section></div></div>
 <div class="content-slab step-slab" id="status-and-public-key">
-<h3 data-step="Step 05">檢查公鑰與狀態</h3>
-<p>獨立節點完成質押或共享節點全員出資後，請查看節點公鑰是否列在網路的活躍服務節點清單中。這能確認節點正在運作、已獲網路認可，且有資格領取獎勵。</p>
-<p>連線至運行服務節點的 VPS，取得服務節點公鑰。</p>
+<h3 data-step="步驟 05">檢查公鑰與狀態</h3>
+<p>質押足額後，請用節點公鑰查詢網路上的活躍服務節點清單，確認節點是否已啟用並具備領取獎勵的資格。</p><p>請確認節點在線上、區塊高度與主網一致，且其他節點能夠連線。僅憑常駐程式的執行狀態，無法確認節點已完成同步或可從外部連線。</p>
+<p>連線至執行服務節點的 VPS，取得服務節點公鑰。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind print_sn_key</code></pre></div>
 <p>檢查服務節點狀態。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind print_sn_status</code></pre></div>
-<p>輸出結果是一長串英文字母與數字。此公鑰用於在已註冊且運作中的服務節點清單上識別你的節點。</p>
+<p>指令會傳回一串由英文字母和數字組成的公鑰。你可以用這把公鑰在已註冊且正常運作的節點清單中找到自己的節點。</p>
 </div>
 <div class="content-slab step-slab" id="node-key-backup">
-<h3 data-step="Step 06">備份服務節點金鑰</h3>
-<p>備份服務節點私鑰。</p>
-<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoin-sn-keys show "$HOME/.bitjudecoin/key_ed25519"</code></pre></div><p>此備份指令使用目前作業系統使用者的預設資料目錄。若 <code translate="no">judecoind</code> 另有設定 <code translate="no">data-dir</code>，請先將路徑改為節點實際使用的資料目錄，再執行指令。</p>
-<p>這一步非常重要。每個服務節點都有專屬的身分私鑰。伺服器損壞、遺失、重灌或遷移時，可能需要用這把私鑰還原節點原有的身分。</p>
+<h3 data-step="步驟 06">備份服務節點私鑰</h3>
+<p>請在他人看不到螢幕的環境中執行以下指令，查看服務節點私鑰。請將私鑰加密後離線備份，切勿分享指令輸出內容。</p>
+<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoin-sn-keys show "$HOME/.bitjudecoin/key_ed25519"</code></pre></div><p>這項指令預設會從目前使用者的資料目錄讀取金鑰。如果啟動 <code translate="no">judecoind</code> 時指定了其他 <code translate="no">data-dir</code>，請先將路徑改為節點實際使用的資料目錄，再執行指令。</p>
+<p>每個服務節點都有一把用來識別身分的私鑰。伺服器損壞、遺失、重灌或移轉時，可能需要用這把私鑰還原節點身分。</p>
 <p>若未備份私鑰，可能會失去原本的節點身分，屆時可能需要重新註冊。</p>
 </div>
 <div class="content-slab step-slab" id="explorer-verification">
-<h3 data-step="Step 07">透過區塊鏈瀏覽器驗證</h3>
-<p>開啟區塊鏈瀏覽器，搜尋服務節點公鑰。</p>
+<h3 data-step="步驟 07">透過區塊鏈瀏覽器驗證</h3>
+<p>打開區塊鏈瀏覽器，搜尋服務節點公鑰。</p>
 <p>若能查到該節點，表示服務節點已成功註冊。</p>
 </div>
 <div class="content-slab" id="optional-systemd-service">
-<h3>選用方式：以 systemd 服務執行</h3>
+<h3>將節點設為 systemd 服務（可選）</h3>
 <p>可以透過命令列參數直接啟動猶大幣節點，或將節點設為系統服務。</p>
 <h4>建立 <code translate="no">judecoin-node.service</code></h4>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>ini</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">#/etc/systemd/system/judecoin-node.service
@@ -221,44 +221,44 @@ sudo systemctl start judecoin-node</code></pre></div>
 </div>
 </div>
 </details>
-<details class="doc-section" id="register-cli-wallet"><summary><div><h2>透過命令列錢包註冊</h2></div></summary><div class="doc-body"><div class="content-slab" id="register-cli-wallet-content">
+<details class="doc-section" id="register-cli-wallet"><summary><div><h2>用命令列錢包註冊節點</h2></div></summary><div class="doc-body"><div class="content-slab" id="register-cli-wallet-content">
 <p>使用命令列錢包取得錢包地址、查詢餘額，並提交服務節點產生的註冊指令。</p>
 <div class="os-grid">
 <div class="os-card" id="linux-cli-wallet-registration">
-<h4>在 Linux 使用命令列錢包註冊</h4>
-<p>進入解壓縮後的猶大幣 CLI 目錄，確認常駐程式正在運作且已同步。接著在同一個目錄開啟另一個終端機，執行命令列錢包。</p>
+<h4>在 Linux 上註冊節點</h4>
+<p>進入解壓縮後的猶大幣 CLI 目錄。如果常駐程式尚未啟動，請執行下列指令啟動，並等候同步完成。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">cd judecoin-x86_64-linux-gnu-v4.1.0
-./judecoind</code></pre></div><p>在同一個資料夾開啟另一個終端機。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">cd judecoin-x86_64-linux-gnu-v4.1.0
-./judecoin-wallet-cli</code></pre></div><p>若語言選項顯示異常，請執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoin-wallet-cli --use-english-language-names</code></pre></div><p>請使用以下錢包指令註冊服務節點。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">address
+./judecoind</code></pre></div><p>另開一個終端機視窗，從同一個目錄啟動命令列錢包。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">cd judecoin-x86_64-linux-gnu-v4.1.0
+./judecoin-wallet-cli</code></pre></div><p>若語言清單顯示異常，可以執行下列指令，以英文顯示語言名稱。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoin-wallet-cli --use-english-language-names</code></pre></div><p>在錢包中依序查看地址、重新整理資料，再查詢餘額。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">address
 refresh
-balance</code></pre></div><p>請貼上由 <code translate="no">prepare_registration</code>產生的完整註冊指令，然後確認。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>文字</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">register_service_node xxxxxxxxxxxxx
+balance</code></pre></div><p>請貼上由 <code translate="no">prepare_registration</code> 產生的完整註冊指令，並核對確認。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>文字</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">register_service_node xxxxxxxxxxxxx
 Y
 exit</code></pre></div></div>
 <div class="os-card" id="windows-cli-wallet-registration">
-<h4>在 Windows 使用命令列錢包註冊</h4>
-<p>開啟解壓縮後的猶大幣資料夾。先啟動常駐程式，再於同一個資料夾開啟終端機操作錢包。</p>
-<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">.\judecoind.exe</code></pre></div><p>在同一個解壓縮後的資料夾開啟另一個終端機。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe</code></pre></div><p>若語言選項顯示異常，請執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe --use-english-language-names</code></pre></div><p>請使用以下錢包指令註冊服務節點。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">address
+<h4>在 Windows 上註冊節點</h4>
+<p>在解壓縮後的猶大幣資料夾開啟終端機。如果常駐程式尚未啟動，請執行下列指令啟動，並等候同步完成。</p>
+<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">.\judecoind.exe</code></pre></div><p>另開一個終端機視窗，從同一個資料夾啟動命令列錢包。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe</code></pre></div><p>若語言清單顯示異常，可以執行下列指令，以英文顯示語言名稱。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe --use-english-language-names</code></pre></div><p>在錢包中依序查看地址、重新整理資料，再查詢餘額。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">address
 refresh
-balance</code></pre></div><p>請貼上由 <code translate="no">prepare_registration</code>產生的完整註冊指令，然後確認。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>文字</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">register_service_node xxxxxxxxxxxxx
+balance</code></pre></div><p>請貼上由 <code translate="no">prepare_registration</code> 產生的完整註冊指令，並核對確認。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>文字</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">register_service_node xxxxxxxxxxxxx
 Y
 exit</code></pre></div></div>
 </div>
 </div></div></details>
 <details class="doc-section" id="recover-cli-wallet"><summary><div><h2>還原命令列錢包</h2></div></summary><div class="doc-body"><div class="content-slab" id="recover-cli-wallet-content">
-<p>已有質押錢包，且須在註冊服務節點前還原時，才需要執行本節步驟。還原後請先核對錢包地址與餘額。</p>
+<p>如果你需要在註冊節點前還原原有的質押錢包，請依照本節步驟操作。還原後，先核對錢包地址與餘額。</p>
 <div class="os-grid">
 <div class="os-card" id="linux-cli-wallet-recovery">
-<h4>在 Linux 還原命令列錢包</h4>
-<p>啟動常駐程式，再於另一個終端機使用原本的 25 個助記詞還原錢包。</p>
+<h4>在 Linux 上還原命令列錢包</h4>
+<p>請先啟動常駐程式，再到另一個終端機視窗，使用原錢包的助記詞（共 25 個單字）還原錢包。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">cd judecoin-x86_64-linux-gnu-v4.1.0
-./judecoind</code></pre></div><p>在同一個資料夾開啟另一個終端機，執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoin-wallet-cli --restore-deterministic-wallet --use-english-language-names</code></pre></div><ol class="compact-steps"><li>輸入錢包名稱。</li><li>依正確順序輸入原本的 25 個助記詞。</li><li>若曾設定助記詞偏移密語，請輸入該密語，否則直接按 Enter。</li><li>設定新的錢包密碼。</li><li>確認還原後的錢包地址正確。</li><li>若不確定還原高度，請使用預設值。</li></ol><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">refresh
+./judecoind</code></pre></div><p>在同一個資料夾開啟另一個終端機，執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoin-wallet-cli --restore-deterministic-wallet --use-english-language-names</code></pre></div><ol class="compact-steps"><li>輸入錢包名稱。</li><li>依照原本的順序輸入助記詞中的 25 個單字。</li><li>如果曾設定助記詞偏移密碼，請輸入原本的偏移密碼。若未設定，直接按 Enter。</li><li>設定新的錢包密碼。</li><li>確認還原後的錢包地址正確。</li><li>若不確定還原高度，請使用預設值。</li></ol><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">refresh
 balance
 address
 exit</code></pre></div></div>
 <div class="os-card" id="windows-cli-wallet-recovery">
-<h4>在 Windows 還原命令列錢包</h4>
-<p>先啟動常駐程式，再於終端機開啟解壓縮後的資料夾，使用原本的 25 個助記詞還原錢包。</p>
-<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">.\judecoind.exe</code></pre></div><p>在同一個解壓縮後的資料夾開啟另一個終端機，執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe --restore-deterministic-wallet --use-english-language-names</code></pre></div><ol class="compact-steps"><li>輸入錢包名稱。</li><li>依正確順序輸入原本的 25 個助記詞。</li><li>若曾設定助記詞偏移密語，請輸入該密語，否則直接按 Enter。</li><li>設定新的錢包密碼。</li><li>確認還原後的錢包地址正確。</li><li>若不確定還原高度，請使用預設值。</li></ol><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">refresh
+<h4>在 Windows 上還原命令列錢包</h4>
+<p>請在解壓縮後的資料夾中啟動常駐程式，再到另一個終端機視窗，使用原錢包的助記詞（共 25 個單字）還原錢包。</p>
+<div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">.\judecoind.exe</code></pre></div><p>在同一個解壓縮後的資料夾開啟另一個終端機，執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>powershell</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">.\judecoin-wallet-cli.exe --restore-deterministic-wallet --use-english-language-names</code></pre></div><ol class="compact-steps"><li>輸入錢包名稱。</li><li>依照原本的順序輸入助記詞中的 25 個單字。</li><li>如果曾設定助記詞偏移密碼，請輸入原本的偏移密碼。若未設定，直接按 Enter。</li><li>設定新的錢包密碼。</li><li>確認還原後的錢包地址正確。</li><li>若不確定還原高度，請使用預設值。</li></ol><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">refresh
 balance
 address
 exit</code></pre></div></div>
@@ -267,32 +267,32 @@ exit</code></pre></div></div>
 <summary><div><h2>服務節點重新啟動指南</h2></div></summary>
 <div class="doc-body">
 <p>本指南說明如何重新啟動猶大幣服務節點。</p>
-<p>本節適用於重新啟動節點、升級後再次執行、伺服器重新開機後恢復運作，或再次檢查節點狀態。</p>
-<p>營運者可依照一致的流程，安全地重新啟動節點。</p>
+<p>以下步驟適用於重新啟動節點、升級後重新執行、伺服器重新啟動後恢復運作，以及再次確認節點狀態。</p>
+<p>每次按相同順序操作，有助於減少重新啟動時的失誤。</p>
 <div class="content-slab" id="restart-process"><h3>重新啟動猶大幣服務節點的步驟</h3>
-<h4><span class="inline-step">步驟 01</span><span>更新伺服器環境</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">sudo apt update
+<h4><span class="inline-step">步驟 01</span><span>更新套件清單並安裝必要工具</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">sudo apt update
 sudo apt install wget tar bzip2 curl -y</code></pre></div>
 <h4><span class="inline-step">步驟 02</span><span>下載猶大幣 CLI</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">wget https://github.com/Judecoin/judecoin/releases/download/v4.1.0/judecoin-linux-x64-v4.1.0.tar.bz2</code></pre></div>
 <h4><span class="inline-step">步驟 03</span><span>解壓縮 CLI 檔案</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">tar -jxvf judecoin-linux-x64-v4.1.0.tar.bz2</code></pre></div>
 <h4><span class="inline-step">步驟 04</span><span>進入猶大幣 CLI 目錄</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">cd judecoin-x86_64-linux-gnu-v4.1.0</code></pre></div>
 <h4><span class="inline-step">步驟 05</span><span>檢查版本</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind --version</code></pre></div><p>確認 CLI 顯示的版本號與下載的版本一致。</p>
-<h4><span class="inline-step">步驟 06</span><span>停止舊的 judecoind 程序</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">pkill judecoind
+<h4><span class="inline-step">步驟 06</span><span>停止舊的 judecoind 處理程序</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">pkill judecoind
 sleep 5
-ps aux | grep judecoind</code></pre></div><p>若只看到 <code translate="no">grep judecoind</code> 這一行，通常代表舊程序已停止。</p><p>此操作只會停止執行中的常駐程式，不會刪除錢包檔案、節點檔案、質押紀錄或 <code translate="no">.bitjudecoin</code> 目錄。</p>
+ps aux | grep judecoind</code></pre></div><p>若只看到 <code translate="no">grep judecoind</code> 這一行，通常說明舊處理程序已經停止。</p><p>此操作只會停止執行中的常駐程式，不會刪除錢包檔案、節點檔案、質押紀錄或 <code translate="no">.bitjudecoin</code> 目錄。</p>
 <h4><span class="inline-step">步驟 07</span><span>重新啟動服務節點</span></h4><p>重新啟動或遷移服務節點前，請確認已備份節點私鑰。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">SERVER_PUBLIC_IP=$(curl -4 -fsS https://ifconfig.me)
 ./judecoind --service-node --service-node-public-ip "$SERVER_PUBLIC_IP" --no-zmq --detach</code></pre></div>
-<h4><span class="inline-step">步驟 08</span><span>檢查節點狀態</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind status</code></pre></div><p>若畫面顯示區塊高度、同步狀態和網路連線資訊，表示節點已重新啟動。</p><p>若仍在同步，請等待同步完成。重新啟動後，節點可能需要一段時間才能完全同步並在區塊鏈瀏覽器中正確顯示。</p>
+<h4><span class="inline-step">步驟 08</span><span>檢查節點狀態</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind status</code></pre></div><p>若畫面顯示區塊高度、同步狀態和網路連線資訊，表示節點已重新啟動。</p><p>若節點仍在同步，請等候同步完成。區塊鏈瀏覽器可能需要一些時間才會顯示最新狀態。</p>
 </div>
 <div class="content-slab" id="restart-common-notes"><h3>注意事項</h3>
-<ol><li>若伺服器已下載並解壓縮目前的 CLI 版本，通常無須重新下載。可直接進入現有的猶大幣 CLI 目錄重新啟動節點。</li><li>若 <code translate="no">./judecoind status</code> 未立即顯示狀態，可能是節點剛啟動，尚未完成初始化。請等候 1 至 2 分鐘後再檢查。</li><li>若長時間仍未顯示狀態，重新啟動前請先確認 <code translate="no">judecoind</code> 是否已經在執行。可使用 <code translate="no">ps aux | grep judecoind</code>。必要時再次執行啟動指令並檢查狀態。</li><li>重新啟動節點不會改變錢包中的質押交易，也不會自動解除質押。請務必先備份節點私鑰。</li><li>請勿刪除 <code translate="no">.bitjudecoin</code> 目錄，也請勿刪除 <code translate="no">key_ed25519</code> 檔案。請勿透露伺服器存取金鑰、錢包私鑰、助記詞、 <code translate="no">.pem</code> 檔案或其他伺服器登入憑證。</li><li>若有新的 CLI 版本，請先閱讀升級說明，再更新版本並重新啟動節點。</li></ol>
-<p>依照上述步驟重新啟動服務節點，有助於減少操作失誤，在伺服器重開機或 CLI 升級後恢復節點運作，維持猶大幣 PoS 服務節點網路的長期穩定。</p>
+<ol><li>若伺服器已下載並解壓縮目前的 CLI 版本，通常無須重新下載。可直接進入現有的猶大幣 CLI 目錄重新啟動節點。</li><li>若 <code translate="no">./judecoind status</code> 未立即顯示狀態，可能是節點剛啟動，尚未完成初始化。請等候 1 至 2 分鐘後再檢查。</li><li>若長時間仍未顯示狀態，重新啟動前請先確認 <code translate="no">judecoind</code> 正在執行。可執行 <code translate="no">ps aux | grep judecoind</code> 檢查。必要時重新執行啟動指令，再次檢視節點狀態。</li><li>重新啟動節點不會改變錢包中的質押交易，也不會自動解除質押。請務必先備份節點私鑰。</li><li>請勿刪除 <code translate="no">.bitjudecoin</code> 目錄或 <code translate="no">key_ed25519</code> 檔案。請勿透露伺服器存取金鑰、錢包私鑰、助記詞、 <code translate="no">.pem</code> 檔案或其他伺服器登入憑證。</li><li>若有新的 CLI 版本，請先閱讀升級說明，再更新版本並重新啟動節點。</li></ol>
+<p>依序執行上述步驟，有助於減少操作失誤，讓節點在伺服器重新啟動或 CLI 升級後恢復運作，維持猶大幣 PoS 網路的穩定性。</p>
 </div>
 </div>
 </details>
 <details class="doc-section" id="service-node-ip-change">
 <summary><div><h2>變更服務節點 IP 位址指南</h2></div></summary>
 <div class="doc-section-body">
-<p>VPS 或伺服器的公用 IP 位址變更時，請保留原服務節點私鑰的備份，停止舊的常駐程式，再使用網路可連線的新公用 IP 位址重新啟動節點。</p>
+<p>伺服器的公用 IP 位址變更時，請先備份原節點私鑰，停止舊的常駐程式，再以新的公用 IP 位址重新啟動節點。請確認其他節點能連到新位址。</p>
 <div class="content-slab" id="ip-change-process"><h3>變更服務節點 IP 位址的步驟</h3>
 <p>執行以下指令，自動取得公用 IP 位址。</p>
 <div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">pkill judecoind
@@ -312,36 +312,36 @@ sleep 30
 </div>
 </details>
 <details class="doc-section" id="service-node-recovery-with-sn-key">
-<summary><div><h2>使用服務節點私鑰還原節點</h2></div></summary>
+<summary><div><h2>使用私鑰還原節點</h2></div></summary>
 <div class="doc-body">
 <p>本指南說明如何使用原有的服務節點私鑰還原猶大幣服務節點。</p>
 <p>若原伺服器遺失、重灌、損壞、遷移或無法使用，但你仍保留原節點私鑰，請依下列步驟操作。</p>
-<p>營運者可依照一致的程序，在新伺服器上安全地還原節點原有的身分。</p>
+<p>這樣就能在新伺服器上沿用原本的節點身分。</p>
 <div class="content-slab" id="recovery-principle"><h3>還原原理</h3><p>每個猶大幣服務節點都有專屬的身分私鑰。</p><p>原伺服器遺失或需要遷移時，可使用原節點私鑰，在新伺服器上還原同一個服務節點身分。</p><p>核心做法如下。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>文字</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">Restore the original SN private key into a key file, place it at:
 ~/.bitjudecoin/key_ed25519</code></pre></div><p>接著使用還原的金鑰重新啟動服務節點。</p></div>
-<div class="content-slab" id="recovery-process"><h3>還原猶大幣服務節點的步驟</h3><p>執行還原指令的作業系統帳號，須與執行下列程式的帳號相同： <code translate="no">judecoind</code>. <code translate="no">NODE_DATA_DIR</code> 在下列指令中指向該使用者的預設 <code translate="no">~/.bitjudecoin</code> 目錄。若已另外設定 <code translate="no">data-dir</code> 或使用 systemd 服務帳號，請將 <code translate="no">NODE_DATA_DIR</code> 設為實際使用的資料目錄，並以相符的帳號執行。</p>
-<h4><span class="inline-step">步驟 01</span><span>安裝必要工具</span></h4><p>登入伺服器終端機，執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">sudo apt update
+<div class="content-slab" id="recovery-process"><h3>還原猶大幣服務節點的步驟</h3><p>執行以下還原指令時，請使用與執行 <code translate="no">judecoind</code> 相同的作業系統帳號。 <code translate="no">NODE_DATA_DIR</code> 在下列指令中指向該使用者的預設 <code translate="no">~/.bitjudecoin</code> 目錄。若已另外設定 <code translate="no">data-dir</code> 或使用 systemd 服務帳號，請將 <code translate="no">NODE_DATA_DIR</code> 設為實際使用的資料目錄，並使用對應帳號執行指令。</p>
+<h4><span class="inline-step">步驟 01</span><span>更新套件清單並安裝必要工具</span></h4><p>登入伺服器終端機，執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">sudo apt update
 sudo apt install wget tar bzip2 curl -y</code></pre></div>
 <h4><span class="inline-step">步驟 02</span><span>下載猶大幣 CLI</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">wget https://github.com/Judecoin/judecoin/releases/download/v4.1.0/judecoin-linux-x64-v4.1.0.tar.bz2</code></pre></div>
 <h4><span class="inline-step">步驟 03</span><span>解壓縮 CLI 檔案</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">tar -jxvf judecoin-linux-x64-v4.1.0.tar.bz2</code></pre></div>
 <h4><span class="inline-step">步驟 04</span><span>進入猶大幣 CLI 目錄</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">cd judecoin-x86_64-linux-gnu-v4.1.0</code></pre></div>
 <h4><span class="inline-step">步驟 05</span><span>檢查 CLI 版本</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind --version</code></pre></div><p>確認 CLI 顯示的版本號與下載的版本一致。</p>
-<h4><span class="inline-step">步驟 06</span><span>停止舊的 judecoind 程序</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">pkill judecoind
+<h4><span class="inline-step">步驟 06</span><span>停止舊的 judecoind 處理程序</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">pkill judecoind
 sleep 5
-ps aux | grep judecoind</code></pre></div><p>若只看到 <code translate="no">grep judecoind</code> 這一行，通常代表舊程序已停止。</p>
-<h4><span class="inline-step">步驟 07</span><span>移除暫存檔 sn_key</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">rm -f sn_key</code></pre></div><p>這能避免與目前目錄中先前留下的 <code translate="no">sn_key</code> 暫存檔發生衝突。</p>
+ps aux | grep judecoind</code></pre></div><p>若只看到 <code translate="no">grep judecoind</code> 這一行，通常說明舊處理程序已經停止。</p>
+<h4><span class="inline-step">步驟 07</span><span>刪除暫存檔 sn_key</span></h4><p>刪除前，請確認 sn_key 是暫存檔，且已妥善備份其中的金鑰。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">rm -f sn_key</code></pre></div><p>這可以避免與當前目錄中殘留的 <code translate="no">sn_key</code> 暫存檔衝突。</p>
 <h4><span class="inline-step">步驟 08</span><span>還原服務節點私鑰</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoin-sn-keys restore sn_key</code></pre></div><p>系統會提示你輸入原服務節點私鑰。</p>
 <h4><span class="inline-step">步驟 09</span><span>建立猶大幣資料目錄</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">NODE_DATA_DIR="$HOME/.bitjudecoin"
 mkdir -p "$NODE_DATA_DIR"</code></pre></div>
-<h4><span class="inline-step">步驟 10</span><span>將還原的 sn_key 複製到服務節點金鑰所在位置</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">cp sn_key "$NODE_DATA_DIR/key_ed25519"</code></pre></div>
-<h4><span class="inline-step">步驟 11</span><span>設定目錄與檔案權限</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">chmod 700 "$NODE_DATA_DIR"
+<h4><span class="inline-step">步驟 10</span><span>將還原的 sn_key 複製到服務節點金鑰所在位置</span></h4><p>如果目的目錄中已有 key_ed25519 檔案，請先備份再覆寫。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">cp sn_key "$NODE_DATA_DIR/key_ed25519"</code></pre></div>
+<h4><span class="inline-step">步驟 11</span><span>設定目錄和檔案權限</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">chmod 700 "$NODE_DATA_DIR"
 chmod 600 "$NODE_DATA_DIR/key_ed25519"</code></pre></div>
 <h4><span class="inline-step">步驟 12</span><span>重新啟動服務節點</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">SERVER_PUBLIC_IP=$(curl -4 -fsS https://ifconfig.me)
 ./judecoind --data-dir "$NODE_DATA_DIR" --service-node --service-node-public-ip "$SERVER_PUBLIC_IP" --no-zmq --detach</code></pre></div>
 <h4><span class="inline-step">步驟 13</span><span>等待節點完成初始化</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">sleep 30</code></pre></div>
 <h4><span class="inline-step">步驟 14</span><span>檢查節點狀態</span></h4><p>執行下列指令。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">./judecoind --data-dir "$NODE_DATA_DIR" status</code></pre></div><p>若畫面顯示區塊高度、同步狀態和網路連線資訊，表示節點已成功啟動。若仍在同步，請等候同步完成。</p><p>剛還原的服務節點可能先顯示以下狀態。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>文字</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">not registered</code></pre></div><p>同步即將完成時，服務節點應顯示以下狀態。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>文字</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">active, proof: never</code></pre></div><p>節點提交新的上線證明後，狀態應類似下方範例。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>文字</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">active, proof: x minutes ago</code></pre></div>
 </div>
-<div class="content-slab" id="full-recovery-command-reference"><h3>完整指令總覽</h3><p>以下依執行順序列出所有指令，供你查閱。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">sudo apt update
+<div class="content-slab" id="full-recovery-command-reference"><h3>完整指令總覽</h3><p>以下指令供查閱。請先核對路徑並備份現有的金鑰檔案，再逐一執行。</p><div class="code-shell"><div class="code-head"><span></span><span></span><span></span><em>bash</em><button class="copy-btn" type="button">複製</button></div><pre translate="no"><code translate="no">sudo apt update
 sudo apt install wget tar bzip2 curl -y
 wget https://github.com/Judecoin/judecoin/releases/download/v4.1.0/judecoin-linux-x64-v4.1.0.tar.bz2
 tar -jxvf judecoin-linux-x64-v4.1.0.tar.bz2
@@ -362,7 +362,7 @@ SERVER_PUBLIC_IP=$(curl -4 -fsS https://ifconfig.me)
 sleep 30
 ./judecoind --data-dir "$NODE_DATA_DIR" status
 ps aux | grep judecoind</code></pre></div></div>
-<div class="content-slab" id="recovery-common-notes"><h3>注意事項</h3><ol><li>還原節點與註冊新節點的目的不同。還原能讓新伺服器沿用原有的節點身分。</li><li>請務必使用原節點私鑰。若改用新私鑰，區塊鏈會將其視為另一個節點身分，可能無法對應原服務節點。</li><li>請勿在多台伺服器上同時使用相同的服務節點私鑰。在新伺服器啟動還原的節點前，請先停止原伺服器上的舊 <code translate="no">judecoind</code> 程序。</li><li>請勿刪除 <code translate="no">key_ed25519</code> 檔案。 <code translate="no">key_ed25519</code> 是節點身分檔案，服務節點須使用此檔案才能以還原後的身分運作。</li><li>請勿洩漏服務節點私鑰。任何取得私鑰的人都可能危及節點身分的安全。</li><li>若節點已在鏈上完成註銷並進入解鎖等待期，即使還原伺服器，原節點也可能無法重新啟用。依鏈上狀態而定，質押資產可能須等到期滿才能解鎖。</li><li>若 <code translate="no">./judecoind --data-dir "$NODE_DATA_DIR" status</code> 未立即顯示狀態，可能是節點剛啟動，尚未完成初始化。請等候 1 至 2 分鐘後再檢查。</li></ol><p>保留原私鑰的情況下，可依照本指南還原猶大幣服務節點。</p><p>清楚的還原流程可減少操作失誤，協助營運者在新伺服器還原原節點身分，維持猶大幣 PoS 服務節點網路長期穩定。</p></div>
+<div class="content-slab" id="recovery-common-notes"><h3>注意事項</h3><ol><li>還原節點時，新伺服器沿用原來的節點身分，無需另行建立新身分。</li><li>請使用原節點的私鑰。若使用新私鑰，網路會將它辨識為另一個節點。</li><li>切勿在多台伺服器上同時使用同一把節點私鑰。在新伺服器上啟動節點前，請先停止原伺服器上的 <code translate="no">judecoind</code> 處理程序。</li><li>請勿刪除 <code translate="no">key_ed25519</code> 檔案。 <code translate="no">key_ed25519</code> 保存服務節點的身分金鑰。還原後，節點需要使用這個檔案才能沿用原來的身分。</li><li>請勿洩漏節點私鑰，以免他人冒用節點身分。</li><li>若節點已在鏈上完成註銷並進入解鎖等待期，即使還原伺服器，原節點也可能無法重新啟用。依鏈上狀態而定，質押資產可能須等到期滿才能解鎖。</li><li>若 <code translate="no">./judecoind --data-dir "$NODE_DATA_DIR" status</code> 未立即顯示狀態，可能是節點剛啟動，尚未完成初始化。請等候 1 至 2 分鐘後再檢查。</li></ol><p>保留原私鑰的情況下，可依照本指南還原猶大幣服務節點。</p><p>還原後，請先確認服務節點公鑰與原始紀錄相符，再檢查同步進度和網路連線，最後到區塊鏈瀏覽器確認節點狀態。</p><p>按照明確的流程操作，可以減少還原時的失誤，幫助營運者在新伺服器上延續原來的節點身分，維護猶大幣 PoS 網路的穩定執行。</p></div>
 </div>
 </details>
 </div>
@@ -372,10 +372,10 @@ ps aux | grep judecoind</code></pre></div></div>
 <div class="container">
 <div class="footer-bottom-row">
 <span>© 2026 jude.org · 保留所有權利</span>
-<div aria-label="社群" class="footer-social" data-community-footer=""><a aria-label="GitHub — 在新分頁開啟" class="social-icon" data-community-channel="github" href="https://github.com/Judecoin" title="GitHub — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1.1-2.7-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1.1A9.7 9.7 0 0 1 12 6.9c.8 0 1.6.1 2.4.3 1.9-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7.7.7 1.1 1.6 1.1 2.7 0 3.8-2.3 4.6-4.6 4.9.4.3.8 1 .8 2v2.6c0 .3.2.6.8.5A10 10 0 0 0 12 2Z"></path></svg></a><a aria-label="Discord — 在新分頁開啟" class="social-icon" data-community-channel="discord" href="https://discord.gg/wcwXGJPyha" title="Discord — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#5865F2"><path d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.864-.609 1.249a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.618-1.249.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.675 4.37a.07.07 0 0 0-.032.027C.533 9.043-.32 13.575.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.631.874-1.296 1.226-1.994a.076.076 0 0 0-.041-.106 13.108 13.108 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.697.772 1.362 1.225 1.993a.076.076 0 0 0 .084.029 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.03-.03ZM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.956 2.419-2.157 2.419Zm7.975 0c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.946 2.419-2.157 2.419Z"></path></svg></a><a aria-label="Telegram — 在新分頁開啟" class="social-icon" data-community-channel="telegram" href="https://t.me/JudecoinCommunity" title="Telegram — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#26A5E4"><path d="M23.91 3.79 20.3 20.84c-.27 1.21-.98 1.5-1.98.93l-5.5-4.06-2.65 2.55c-.29.3-.54.54-1.1.54l.39-5.6L19.65 5.88c.44-.39-.1-.61-.68-.22L6.38 13.58.95 11.88c-1.18-.37-1.2-1.18.25-1.75L22.44 1.94c.99-.36 1.85.23 1.47 1.85Z"></path></svg></a><a aria-label="X — 在新分頁開啟" class="social-icon" data-community-channel="x" href="https://x.com/judecoin_" title="X — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.189L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.49h2.039L6.487 3.24H4.3z"></path></svg></a><a aria-label="YouTube — 在新分頁開啟" class="social-icon" data-community-channel="youtube" href="https://www.youtube.com/@Judecoin-Community" title="YouTube — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#FF0033" d="M23.498 6.186a3.02 3.02 0 0 0-2.124-2.138C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.374.503A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.124 2.138c1.869.503 9.374.503 9.374.503s7.505 0 9.374-.503a3.02 3.02 0 0 0 2.124-2.138C24 15.93 24 12 24 12s0-3.93-.502-5.814Z"></path><path fill="#FFFFFF" d="M9.545 15.568 15.818 12 9.545 8.432Z"></path></svg></a><a aria-label="前往 Facebook — 在新分頁開啟" class="social-icon" data-community-channel="facebook" href="https://www.facebook.com/" title="前往 Facebook — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.98" fill="#FFFFFF"></circle><path fill="#0866FF" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.026 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.931-1.956 1.887v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"></path></svg></a></div>
+<div aria-label="社群" class="footer-social" data-community-footer=""><a aria-label="GitHub — 在新分頁開啟" class="social-icon" data-community-channel="github" href="https://github.com/Judecoin" title="GitHub — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1.1-2.7-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1.1A9.7 9.7 0 0 1 12 6.9c.8 0 1.6.1 2.4.3 1.9-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7.7.7 1.1 1.6 1.1 2.7 0 3.8-2.3 4.6-4.6 4.9.4.3.8 1 .8 2v2.6c0 .3.2.6.8.5A10 10 0 0 0 12 2Z"></path></svg></a><a aria-label="Discord — 在新分頁開啟" class="social-icon" data-community-channel="discord" href="https://discord.gg/wcwXGJPyha" title="Discord — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#5865F2"><path d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.864-.609 1.249a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.618-1.249.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.675 4.37a.07.07 0 0 0-.032.027C.533 9.043-.32 13.575.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.631.874-1.296 1.226-1.994a.076.076 0 0 0-.041-.106 13.108 13.108 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.697.772 1.362 1.225 1.993a.076.076 0 0 0 .084.029 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.03-.03ZM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.956 2.419-2.157 2.419Zm7.975 0c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.946 2.419-2.157 2.419Z"></path></svg></a><a aria-label="Telegram — 在新分頁開啟" class="social-icon" data-community-channel="telegram" href="https://t.me/JudecoinCommunity" title="Telegram — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#26A5E4"><path d="M23.91 3.79 20.3 20.84c-.27 1.21-.98 1.5-1.98.93l-5.5-4.06-2.65 2.55c-.29.3-.54.54-1.1.54l.39-5.6L19.65 5.88c.44-.39-.1-.61-.68-.22L6.38 13.58.95 11.88c-1.18-.37-1.2-1.18.25-1.75L22.44 1.94c.99-.36 1.85.23 1.47 1.85Z"></path></svg></a><a aria-label="X — 在新分頁開啟" class="social-icon" data-community-channel="x" href="https://x.com/judecoin_" title="X — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.189L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.49h2.039L6.487 3.24H4.3z"></path></svg></a><a aria-label="YouTube — 在新分頁開啟" class="social-icon" data-community-channel="youtube" href="https://www.youtube.com/@Judecoin-Community" title="YouTube — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#FF0033" d="M23.498 6.186a3.02 3.02 0 0 0-2.124-2.138C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.374.503A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.124 2.138c1.869.503 9.374.503 9.374.503s7.505 0 9.374-.503a3.02 3.02 0 0 0 2.124-2.138C24 15.93 24 12 24 12s0-3.93-.502-5.814Z"></path><path fill="#FFFFFF" d="M9.545 15.568 15.818 12 9.545 8.432Z"></path></svg></a><a aria-label="前往 Facebook — 在新分頁開啟" class="social-icon" data-community-channel="facebook" href="https://www.facebook.com/profile.php?id=100087735516612" title="前往 Facebook — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.98" fill="#FFFFFF"></circle><path fill="#0866FF" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.026 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.931-1.956 1.887v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"></path></svg></a></div>
 </div>
 </div>
 </footer>
 <script src="../assets/js/pages/service-nodes.js?v=20261218r3"></script>
-<script src="../assets/js/site.js?v=20261218r3"></script></body>
+<script src="../assets/js/site.js?v=20261218r7"></script></body>
 </html>

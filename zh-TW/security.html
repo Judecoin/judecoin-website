@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1" name="viewport">
 <title>安全中心 | 猶大幣</title>
-<meta content="猶大幣安全中心，涵蓋錢包助記詞備份、錢包密碼安全、服務節點私鑰、伺服器存取、備份、釣魚防護、GitHub 安全與恢復準備。" name="description">
+<meta content="了解如何備份錢包助記詞、密碼和服務節點私鑰，保護伺服器登入憑證，識別釣魚訊息，以及在遷移節點前檢查還原資料。" name="description">
 <script src="../assets/js/auto-theme.js?v=20261218r3"></script>
 <link href="../assets/css/base.css" rel="stylesheet">
 <link href="../assets/css/theme.css" rel="stylesheet">
@@ -12,33 +12,33 @@
 <link href="../assets/css/footer.css" rel="stylesheet">
 <link href="../assets/css/components.css" rel="stylesheet">
 <link href="../assets/css/pages/security.css" rel="stylesheet">
-<link href="../assets/css/site-complete-fixes.css?v=20260603-hero-wrap-android-final-v2" rel="stylesheet">
-<meta content="index, follow" name="robots"><link href="https://www.judecoin.info/zh-TW/security.html" rel="canonical"><link href="https://www.judecoin.info/security.html" hreflang="en" rel="alternate"><link href="https://www.judecoin.info/zh-CN/security.html" hreflang="zh-CN" rel="alternate"><link href="https://www.judecoin.info/zh-TW/security.html" hreflang="zh-TW" rel="alternate"><link href="https://www.judecoin.info/de/security.html" hreflang="de" rel="alternate"><link href="https://www.judecoin.info/ja/security.html" hreflang="ja" rel="alternate"><link href="https://www.judecoin.info/ko/security.html" hreflang="ko" rel="alternate"><link href="https://www.judecoin.info/it/security.html" hreflang="it" rel="alternate"><link href="https://www.judecoin.info/nl/security.html" hreflang="nl" rel="alternate"><link href="https://www.judecoin.info/ru/security.html" hreflang="ru" rel="alternate"><link href="https://www.judecoin.info/es/security.html" hreflang="es" rel="alternate"><link href="https://www.judecoin.info/security.html" hreflang="x-default" rel="alternate"><meta content="website" property="og:type"><meta content="猶大幣" property="og:site_name"><meta content="安全中心 | 猶大幣" property="og:title"><meta content="猶大幣安全中心，涵蓋錢包助記詞備份、錢包密碼安全、服務節點私鑰、伺服器存取、備份、釣魚防護、GitHub 安全與恢復準備。" property="og:description"><meta content="https://www.judecoin.info/zh-TW/security.html" property="og:url"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" property="og:image"><meta content="zh_TW" property="og:locale"><meta content="summary_large_image" name="twitter:card"><meta content="安全中心 | 猶大幣" name="twitter:title"><meta content="猶大幣安全中心，涵蓋錢包助記詞備份、錢包密碼安全、服務節點私鑰、伺服器存取、備份、釣魚防護、GitHub 安全與恢復準備。" name="twitter:description"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" name="twitter:image"><link href="../assets/css/community-icons.css?v=20260909-final" rel="stylesheet"></head>
+<link href="../assets/css/site-complete-fixes.css?v=20261218r10" rel="stylesheet">
+<meta content="index, follow" name="robots"><link href="https://www.judecoin.info/zh-TW/security.html" rel="canonical"><link href="https://www.judecoin.info/security.html" hreflang="en" rel="alternate"><link href="https://www.judecoin.info/zh-CN/security.html" hreflang="zh-CN" rel="alternate"><link href="https://www.judecoin.info/zh-TW/security.html" hreflang="zh-TW" rel="alternate"><link href="https://www.judecoin.info/de/security.html" hreflang="de" rel="alternate"><link href="https://www.judecoin.info/ja/security.html" hreflang="ja" rel="alternate"><link href="https://www.judecoin.info/ko/security.html" hreflang="ko" rel="alternate"><link href="https://www.judecoin.info/it/security.html" hreflang="it" rel="alternate"><link href="https://www.judecoin.info/nl/security.html" hreflang="nl" rel="alternate"><link href="https://www.judecoin.info/ru/security.html" hreflang="ru" rel="alternate"><link href="https://www.judecoin.info/es/security.html" hreflang="es" rel="alternate"><link href="https://www.judecoin.info/security.html" hreflang="x-default" rel="alternate"><meta content="website" property="og:type"><meta content="猶大幣" property="og:site_name"><meta content="安全中心 | 猶大幣" property="og:title"><meta content="了解如何備份錢包助記詞、密碼和服務節點私鑰，保護伺服器登入憑證，識別釣魚訊息，以及在遷移節點前檢查還原資料。" property="og:description"><meta content="https://www.judecoin.info/zh-TW/security.html" property="og:url"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" property="og:image"><meta content="zh_TW" property="og:locale"><meta content="summary_large_image" name="twitter:card"><meta content="安全中心 | 猶大幣" name="twitter:title"><meta content="了解如何備份錢包助記詞、密碼和服務節點私鑰，保護伺服器登入憑證，識別釣魚訊息，以及在遷移節點前檢查還原資料。" name="twitter:description"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" name="twitter:image"><link href="../assets/css/community-icons.css?v=20260909-final" rel="stylesheet"></head>
 <body data-i18n-mode="translated" data-selected-lang="zh-TW">
 <header class="site-header">
 <a class="logo notranslate" href="index.html" title="首頁"><span class="logo-mark"><img alt="猶大幣" src="../assets/images/judecoin-logo.png"></span><span class="logo-word">JUDECOIN</span></a>
-<nav class="nav"><div class="nav-item"><button class="nav-button" type="button">猶大幣</button><div class="dropdown"><a href="what-is-judecoin.html">什麼是猶大幣？</a><a href="why-buy-jude.html">為什麼購買 $JUDE？</a><a href="roadmap.html">路線圖</a><a href="faq.html">常見問題</a></div></div><div class="nav-item"><button class="nav-button" type="button">質押</button><div class="dropdown"><a href="how-do-I-stake-$JUDE.html">如何質押 $JUDE？</a><a href="service-nodes.html">服務節點</a></div></div><div class="nav-item"><button class="nav-button" type="button">打造</button><div class="dropdown"><a href="what-can-be-built.html">可以打造什麼？</a><a href="atomic-swaps.html">原子交換</a><a href="https://www.judeblock.org/" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅰ</a><a href="https://www.judeblock.net" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅱ</a><a href="https://judeblock.io" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅲ</a></div></div><div class="nav-item"><button class="nav-button" type="button">社群</button><div class="dropdown"><a href="get-involved.html">參與專案</a><a href="who-uses-judecoin.html">誰在使用猶大幣？</a><a href="community-news.html">社群消息</a><a href="security.html">安全中心</a><a href="join-us.html">加入我們</a></div></div></nav>
+<nav class="nav"><div class="nav-item"><button class="nav-button" type="button">猶大幣</button><div class="dropdown"><a href="what-is-judecoin.html">什麼是猶大幣？</a><a href="why-buy-jude.html">為什麼購買 $JUDE？</a><a href="consensus-evolution.html">共識機制演進</a><a href="roadmap.html">路線圖</a><a href="faq.html">常見問題</a></div></div><div class="nav-item"><button class="nav-button" type="button">質押</button><div class="dropdown"><a href="how-do-I-stake-$JUDE.html">如何質押 $JUDE？</a><a href="service-nodes.html">服務節點</a></div></div><div class="nav-item"><button class="nav-button" type="button">開發</button><div class="dropdown"><a href="what-can-be-built.html">可以開發哪些應用？</a><a href="atomic-swaps.html">原子交換</a><a href="https://www.judeblock.org/" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅰ</a><a href="https://www.judeblock.net" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅱ</a><a href="https://judeblock.io" rel="noopener noreferrer" target="_blank">區塊鏈瀏覽器 Ⅲ</a></div></div><div class="nav-item"><button class="nav-button" type="button">社群</button><div class="dropdown"><a href="get-involved.html">參與專案</a><a href="who-uses-judecoin.html">誰在使用猶大幣？</a><a href="community-news.html">社群消息</a><a href="security.html">安全中心</a><a href="join-us.html">加入我們</a></div></div></nav>
 <div class="header-actions"><div aria-label="語言" class="lang-switch notranslate" translate="no">
 <button aria-expanded="false" aria-haspopup="true" aria-label="語言：繁體中文" class="control lang-button notranslate" translate="no" type="button">繁體中文 <span aria-hidden="true">⌃</span></button>
 <div class="lang-menu notranslate" role="menu" translate="no">
 <a class="notranslate" data-lang="en" href="../security.html" role="menuitem" translate="no">English</a>
-<a class="notranslate" data-lang="zh-CN" href="../zh-CN/security.html" role="menuitem" translate="no">简体中文</a>
-<a aria-current="true" class="active notranslate" data-lang="zh-TW" href="../zh-TW/security.html" role="menuitem" translate="no">繁體中文</a>
 <a class="notranslate" data-lang="de" href="../de/security.html" role="menuitem" translate="no">Deutsch</a>
-<a class="notranslate" data-lang="ja" href="../ja/security.html" role="menuitem" translate="no">日本語</a>
-<a class="notranslate" data-lang="ko" href="../ko/security.html" role="menuitem" translate="no">한국어</a>
+<a class="notranslate" data-lang="es" href="../es/security.html" role="menuitem" translate="no">Español</a>
 <a class="notranslate" data-lang="it" href="../it/security.html" role="menuitem" translate="no">Italiano</a>
 <a class="notranslate" data-lang="nl" href="../nl/security.html" role="menuitem" translate="no">Nederlands</a>
 <a class="notranslate" data-lang="ru" href="../ru/security.html" role="menuitem" translate="no">русский язык</a>
-<a class="notranslate" data-lang="es" href="../es/security.html" role="menuitem" translate="no">Español</a>
+<a class="notranslate" data-lang="ja" href="../ja/security.html" role="menuitem" translate="no">日本語</a>
+<a class="notranslate" data-lang="ko" href="../ko/security.html" role="menuitem" translate="no">한국어</a>
+<a class="notranslate" data-lang="zh-CN" href="../zh-CN/security.html" role="menuitem" translate="no">简体中文</a>
+<a aria-current="true" class="active notranslate" data-lang="zh-TW" href="../zh-TW/security.html" role="menuitem" translate="no">繁體中文</a>
 </div>
 </div><button aria-label="切換主題" class="control" data-theme-toggle="">☾</button><a aria-label="下載錢包" class="btn btn-primary header-download-link" href="downloads.html" title="下載錢包">下載錢包</a></div>
 </header>
 <main class="security-page"><section aria-labelledby="security-title" class="security-shell security-hero">
 <div>
 <h1 class="hero-title" id="security-title">安全中心</h1>
-<p class="hero-lead">保護錢包、金鑰、伺服器存取權與服務節點身分。</p>
-<p class="hero-text">服務節點運行不只是質押與啟動伺服器。營運者還需要保護錢包恢復資訊、私鑰、存取檔案、節點記錄與備份材料，確保資金、基礎設施與節點身分可恢復且保持安全。</p>
+<p class="hero-lead">保護錢包、金鑰、伺服器存取權限和服務節點身分。</p>
+<p class="hero-text">營運服務節點需要質押 JUDE，並持續維護伺服器。請妥善保管錢包還原資料、私鑰、伺服器登入憑證、節點紀錄與備份，以便在設備故障或移轉時還原錢包及原有的節點身分。</p>
 </div>
 <div aria-label="安全中心" class="security-visual"><span aria-hidden="true" class="scan s1"></span><span aria-hidden="true" class="scan s2"></span>
 <span aria-hidden="true" class="security-ring r1"></span><span aria-hidden="true" class="security-ring r2"></span><span aria-hidden="true" class="security-ring r3"></span>
@@ -50,89 +50,89 @@
 <div class="security-node n-server"><strong>伺服器存取</strong><span>保護 .pem 檔案</span></div>
 <div class="security-node n-backup"><strong>備份</strong><span>分開存放於安全位置</span></div>
 </div>
-</section><div class="security-shell grouped-security"><section aria-labelledby="critical-security-materials" class="security-group"><div class="group-head"><h2 id="critical-security-materials">關鍵安全材料</h2><p>保護可恢復錢包、識別服務節點或存取伺服器的材料。</p></div><div class="security-grid"><article class="security-card" id="wallet-seed-phrase-backup">
+</section><div class="security-shell grouped-security"><section aria-labelledby="critical-security-materials" class="security-group"><div class="group-head"><h2 id="critical-security-materials">需要妥善保管的資料</h2><p>任何可用於還原錢包、識別服務節點或登入伺服器的資料都應妥善保管。</p></div><div class="security-grid"><article class="security-card" id="wallet-seed-phrase-backup" style="scroll-margin-top:126px">
 <div class="card-number">01</div>
 <h3>錢包助記詞備份</h3>
-<p>錢包助記詞是最重要的恢復工具之一。</p>
-<ul><li>不要與任何人分享助記詞</li><li>不要透過聊天軟體或電子郵件傳送助記詞</li><li>不要將助記詞以明文儲存在連網電腦上</li><li>不要截圖保存助記詞</li><li>不要將助記詞上傳至雲端儲存</li><li>不要把助記詞貼到未知網站或工具中</li><li>至少保留一份離線備份並存放在安全位置</li></ul>
-<p>如果錢包助記詞遺失，錢包可能無法恢復；如果助記詞外洩，錢包資金可能面臨風險。</p>
-</article><article class="security-card" id="wallet-password-backup">
+<p>助記詞是還原錢包的重要憑證。</p>
+<ul><li>不要與任何人分享助記詞</li><li>不要透過聊天軟體或電子郵件傳送助記詞</li><li>不要將助記詞以明文保存在連網的電腦上</li><li>不要截圖保存助記詞</li><li>不要將助記詞上傳到雲端</li><li>不要將助記詞貼上到來源不明的網站或工具中</li><li>至少保留一份離線備份並存放在安全位置</li></ul>
+<p>遺失助記詞可能導致錢包無法還原。助記詞一旦外洩，錢包裡的資金就可能遭竊。</p><p><strong>Palm Wallet</strong></p><p>每種資產都有各自的還原資料。舉例來說，你可以用 Palm Wallet 的 BTC 助記詞，在相容的比特幣錢包中還原原本的 BTC 帳戶。</p>
+</article><article class="security-card" id="wallet-password-backup" style="scroll-margin-top:126px">
 <div class="card-number">02</div>
 <h3>錢包密碼備份</h3>
-<p>錢包密碼同樣重要。</p>
+<p>錢包密碼用於解鎖本機錢包。僅憑密碼無法在新裝置上還原錢包。</p>
 <ul><li>使用強密碼</li><li>不要使用簡單密碼</li><li>不要將錢包密碼與助記詞存放在一起</li><li>不要把錢包密碼傳給任何人</li><li>必要時保留安全的離線備份</li></ul>
-<p>良好的做法是將錢包助記詞與錢包密碼分開保存。</p>
+<p>請將錢包密碼與助記詞分開保管。</p><p><strong>還原 JUDE 桌面版錢包的三種方式</strong></p><p>使用助記詞還原時，請選擇還原日期或區塊高度，再設定新密碼。</p><p>若要以金鑰還原錢包並取回完整的轉帳權限，請備妥錢包地址、私有檢視金鑰與私有支出金鑰。</p><p>若使用備份檔還原，請將錢包主檔和對應的 .keys 檔放在同一個資料夾，再以原密碼開啟主檔。同步完成後，核對錢包地址與餘額。</p>
 </article><article class="security-card" id="service-node-private-key-backup">
 <div class="card-number">03</div>
 <h3>服務節點私鑰備份</h3>
-<p>服務節點私鑰用於識別服務節點。金鑰檔案通常位於 /home/ubuntu/.bitjudecoin/key_ed25519。</p>
-<ul><li>不要分享服務節點私鑰</li><li>不要透過聊天軟體或電子郵件傳送它</li><li>不要將它發布到公開群組</li><li>不要將它上傳至公開雲端儲存</li><li>至少保留兩份離線備份</li><li>將備份分別存放在安全位置</li></ul>
-<p>如果伺服器遺失、損壞、重新安裝或遷移，可能需要服務節點私鑰來恢復原本的服務節點身分。</p>
+<p>私鑰用來識別服務節點的身分。金鑰檔通常存放在 /home/ubuntu/.bitjudecoin/key_ed25519。</p>
+<ul><li>不要分享服務節點私鑰</li><li>請勿透過通訊軟體或電子郵件傳送私鑰</li><li>不要將它發布到公開群組</li><li>不要將它上傳至公開雲端儲存</li><li>至少保留兩份離線備份</li><li>將備份分別存放在安全位置</li></ul>
+<p>若伺服器遺失、損壞、重灌系統或需要遷移，可能需要這把私鑰才能還原原有的節點身分。</p>
 </article><article class="security-card" id="pem-server-access-file-backup">
 <div class="card-number">04</div>
-<h3>.pem 伺服器存取檔案備份</h3>
-<p>.pem 檔案用於存取伺服器。如果 .pem 檔案遺失，可能會失去正常 SSH 登入伺服器的能力。</p>
-<ul><li>不要與任何人分享 .pem 檔案</li><li>不要將它上傳至公開儲存空間</li><li>不要只把它存放在一台電腦上</li><li>保留加密的離線備份</li><li>使用清楚的檔名避免混淆</li><li>若管理多個節點，請謹慎保存不同伺服器金鑰</li></ul>
-<p>.pem 檔案應視為敏感存取檔案。</p>
-</article></div></section><section aria-labelledby="backup-and-recovery-structure" class="security-group"><div class="group-head"><h2 id="backup-and-recovery-structure">備份與恢復結構</h2><p>使用分離備份與私人記錄，讓錢包與服務節點恢復不依賴單一裝置。</p></div><div class="security-grid"><article class="security-card" id="server-information-backup">
+<h3>備份伺服器的 .pem 金鑰檔案</h3>
+<p>如果你使用 .pem 檔透過 SSH 登入伺服器，檔案一旦遺失，就可能無法再用這把金鑰登入。</p>
+<ul><li>不要與任何人分享 .pem 檔案</li><li>不要將它上傳至公開儲存空間</li><li>不要只把它存放在一台電腦上</li><li>保留加密的離線備份</li><li>給金鑰檔案起容易辨認的名稱，避免混淆</li><li>管理多個節點時，請註明每把金鑰對應哪一台伺服器</li></ul>
+<p>.pem 檔案含有敏感的登入憑證，請妥善保管。</p>
+</article></div></section><section aria-labelledby="backup-and-recovery-structure" class="security-group"><div class="group-head"><h2 id="backup-and-recovery-structure">如何安排備份與還原</h2><p>請將備份與個人紀錄分開保管，避免還原錢包或服務節點時只能依賴同一部裝置。</p></div><div class="security-grid"><article class="security-card" id="server-information-backup">
 <div class="card-number">05</div>
 <h3>伺服器資訊備份</h3>
-<p>服務節點營運者應保存一份基本的私人伺服器資訊記錄。</p>
-<ul><li>伺服器區域</li><li>伺服器供應商</li><li>實例名稱</li><li>公用 IP 位址</li><li>CLI 版本</li><li>服務節點公鑰</li><li>用於註冊的錢包</li><li>註冊日期</li><li>目前節點狀態</li><li>升級或重啟備註</li></ul>
-<p>不要公開發布這份完整記錄。它適合用於私人管理與恢復。</p>
+<p>請分別記下每台伺服器的以下資訊，並妥善保管。</p>
+<ul><li>伺服器區域</li><li>伺服器供應商</li><li>實例名稱</li><li>公用 IP 位址</li><li>CLI 版本</li><li>服務節點公鑰</li><li>用於註冊的錢包</li><li>註冊日期</li><li>目前節點狀態</li><li>升級或重新啟動備註</li></ul>
+<p>這份完整紀錄僅供個人管理和還原節點時使用，請勿公開。</p>
 </article><article class="security-card" id="recommended-backup-structure">
 <div class="card-number">06</div>
-<h3>建議的備份結構</h3>
-<p>重要檔案不應只存在於單一位置。</p>
-<ul><li>用於日常備份重要檔案的主要加密 USB 隨身碟</li><li>分開存放且很少連接的離線加密 USB 隨身碟</li><li>紙本備份助記詞等重要恢復資訊</li><li>記錄伺服器區域與服務節點公鑰的私人節點記錄檔</li></ul>
-<p>分離式備份結構可以降低單一裝置故障或存取問題帶來的風險。</p>
+<h3>建議的備份方式</h3>
+<p>請將重要檔案備份在不同的地方。</p>
+<ul><li>每天用一支加密 USB 隨身碟備份重要檔案</li><li>另一支加密 USB 隨身碟分開保管，平時保持離線，需要時才連接電腦</li><li>將助記詞等重要還原資料抄在紙上，妥善保存</li><li>另外記下伺服器所在區域及對應的服務節點公鑰</li></ul>
+<p>分開保存備份，可以降低裝置損壞或無法存取時丟失資料的風險。</p>
 </article><article class="security-card" id="hardware-encrypted-usb-drive">
 <div class="card-number">07</div>
 <h3>硬體加密 USB 隨身碟</h3>
-<p>硬體加密 USB 隨身碟可用於保存敏感檔案。</p>
-<ul><li>服務節點私鑰備份</li><li>.pem 檔案備份</li><li>節點記錄檔</li><li>錢包恢復筆記</li><li>重要操作文件</li><li>至少使用兩個加密 USB 隨身碟</li><li>將它們存放在不同的安全位置</li><li>不要把兩份備份放在同一個包或同一台電腦中</li><li>依賴 USB 隨身碟前先進行測試</li><li>妥善保存密碼，並與 USB 隨身碟分開存放</li></ul>
-<p>只有在備份裝置與密碼都受到保護時，加密備份才真正有用。</p>
-</article></div></section><section aria-labelledby="never-share-these-materials" class="security-group"><div class="group-head"><h2 id="never-share-these-materials">切勿分享這些材料</h2><p>恢復材料、私鑰、存取檔案與敏感截圖不應透過公共或私人管道傳送。</p></div><div class="security-grid"><article class="security-card warning-card" id="what-should-never-be-shared">
+<p>硬體加密 USB 隨身碟可用於保存以下敏感資料。</p>
+<ul><li>服務節點私鑰備份</li><li>.pem 檔案備份</li><li>節點紀錄</li><li>錢包還原筆記</li><li>重要操作文件</li><li>至少使用兩個加密 USB 隨身碟</li><li>將它們存放在不同的安全位置</li><li>請勿將兩支隨身碟放在同一個包包裡，也不要同時插在同一台電腦上</li><li>先測試 USB 隨身碟能否正常讀寫，再用它保存備份</li><li>將密碼與 USB 隨身碟分開保管</li></ul>
+<p>加密備份與解密密碼都要妥善保管。</p>
+</article></div></section><section aria-labelledby="never-share-these-materials" class="security-group"><div class="group-head"><h2 id="never-share-these-materials">不應分享的資料</h2><p>不要在公開管道或私訊中發送還原資料、私鑰、伺服器金鑰檔案或含有敏感資訊的螢幕截圖。</p></div><div class="security-grid"><article class="security-card warning-card" id="what-should-never-be-shared">
 <div class="card-number">08</div>
 <h3>哪些資料絕不能分享</h3>
-<p>絕不要分享敏感的錢包、伺服器或服務節點存取資訊。</p>
-<ul><li>錢包助記詞</li><li>錢包私鑰</li><li>錢包密碼</li><li>檢視金鑰</li><li>花費金鑰</li><li>錢包檔案</li><li>服務節點私鑰</li><li>.pem 檔案</li><li>伺服器登入憑證</li><li>驗證碼</li><li>包含敏感資訊的後台截圖</li></ul>
-<p>如果有人索取這些內容，請將其視為嚴重安全風險。</p>
-</article></div></section><section aria-labelledby="communication-and-community-safety" class="security-group"><div class="group-head"><h2 id="communication-and-community-safety">溝通與社群安全</h2><p>在公共管道、電子郵件、截圖與貢獻流程中減少可避免的暴露。</p></div><div class="security-grid"><article class="security-card" id="email-and-phishing-safety">
+<p>下列資料關係到錢包、伺服器或服務節點的安全，請勿提供給他人。</p>
+<ul><li>錢包助記詞</li><li>錢包私鑰</li><li>錢包密碼</li><li>檢視金鑰</li><li>支出金鑰</li><li>錢包檔案</li><li>服務節點私鑰</li><li>.pem 檔案</li><li>伺服器登入憑證</li><li>驗證碼</li><li>包含敏感資訊的後台截圖</li></ul>
+<p>無論是誰向你索取這些資料，都要提高警覺。</p>
+</article></div></section><section aria-labelledby="communication-and-community-safety" class="security-group"><div class="group-head"><h2 id="communication-and-community-safety">溝通與社群安全</h2><p>在公開討論、發送郵件、分享螢幕截圖或提交專案貢獻時，避免洩露敏感資訊。</p></div><div class="security-grid"><article class="security-card" id="email-and-phishing-safety">
 <div class="card-number">09</div>
-<h3>電子郵件與釣魚安全</h3>
-<p>對聲稱代表專案、社群或技術團隊的電子郵件或訊息保持謹慎。</p>
-<ul><li>檢查寄件者是否使用可信任網域</li><li>檢查訊息是否要求私鑰或助記詞</li><li>檢查是否存在可疑連結</li><li>檢查訊息是否試圖製造急迫感</li><li>回覆前透過可信任的專案管道確認身分</li></ul>
-<p>絕不要透過電子郵件提供私鑰、助記詞、錢包檔案或伺服器存取檔案。</p>
+<h3>防範釣魚郵件和訊息</h3>
+<p>收到自稱來自專案、社群或技術團隊的電子郵件或訊息時，請先查證來源。</p>
+<ul><li>核對寄件者的信箱網域名稱是否可信</li><li>檢查訊息是否要求私鑰或助記詞</li><li>檢查是否存在可疑連結</li><li>留意對方是否刻意催促你立即操作</li><li>回復前透過可信的官方管道覈實對方身分</li></ul>
+<p>切勿透過電子郵件傳送私鑰、助記詞、錢包檔案或伺服器登入憑證。</p>
 </article><article class="security-card" id="github-and-community-safety">
 <div class="card-number">10</div>
 <h3>GitHub 與社群安全</h3>
-<p>在參與 GitHub Discussions 或文件貢獻時，避免暴露私人營運資訊。</p>
-<ul><li>不要發布錢包助記詞</li><li>不要發布服務節點私鑰</li><li>不要發布 .pem 檔案</li><li>不要發布伺服器登入資訊</li><li>不要發布完整後台截圖</li><li>分享截圖前移除個人資訊</li><li>避免公開暴露大量持倉或節點所有權細節</li></ul>
-<p>社群貢獻應該有幫助，但不應暴露私人營運資訊。</p>
-</article></div></section><section aria-labelledby="migration-and-recovery-readiness" class="security-group"><div class="group-head"><h2 id="migration-and-recovery-readiness">遷移與恢復準備</h2><p>在更換伺服器、移動資金或恢復服務節點身分之前，請先確認恢復材料。</p></div><div class="security-grid"><article class="security-card" id="before-server-migration-or-recovery">
+<p>在 GitHub Discussions 發言或提交文件時，請勿透露節點維運的敏感資訊。</p>
+<ul><li>不要發布錢包助記詞</li><li>不要發布服務節點私鑰</li><li>不要發布 .pem 檔案</li><li>不要發布伺服器登入資訊</li><li>不要發布完整後台截圖</li><li>分享截圖前移除個人資訊</li><li>避免公開大額持幣資訊，或透露哪些節點由你持有</li></ul>
+<p>分享經驗時，請只提供解決問題所需的資訊，保護個人和節點的隱私。</p>
+</article></div></section><section aria-labelledby="migration-and-recovery-readiness" class="security-group"><div class="group-head"><h2 id="migration-and-recovery-readiness">移轉與還原前的準備</h2><p>更換伺服器、移轉資金或還原節點身分前，請先檢查還原資料是否齊全。</p></div><div class="security-grid"><article class="security-card" id="before-server-migration-or-recovery">
 <div class="card-number">11</div>
-<h3>伺服器遷移或恢復之前</h3>
-<p>在遷移或恢復節點之前，請確認所需的存取與身分材料可用。</p>
-<ul><li>服務節點私鑰備份</li><li>.pem 檔案或新伺服器存取權</li><li>CLI 版本資訊</li><li>服務節點公鑰</li><li>節點記錄</li><li>錢包存取</li><li>安全工作環境</li></ul>
-<p>如果不確定服務節點私鑰是否正確，不要開始恢復工作。</p>
-</article></div></section><section aria-labelledby="basic-backup-checklist" class="security-group"><div class="group-head"><h2 id="basic-backup-checklist">基本備份檢查清單</h2><p>在運行或維護服務節點前，請使用這份最終檢查清單。</p></div><div class="security-grid"><article class="security-card checklist-card" id="basic-backup-checklist-2">
+<h3>移轉或還原伺服器前</h3>
+<p>遷移或還原節點前，請確認可以正常登入伺服器，並備齊還原節點身分所需的資料。</p>
+<ul><li>服務節點私鑰備份</li><li>.pem 檔或其他登入新伺服器的方式</li><li>CLI 版本資訊</li><li>服務節點公鑰</li><li>節點記錄</li><li>錢包存取權限</li><li>安全工作環境</li></ul>
+<p>如果不確定服務節點私鑰是否正確，請先暫停還原作業。</p>
+</article></div></section><section aria-labelledby="basic-backup-checklist" class="security-group"><div class="group-head"><h2 id="basic-backup-checklist">基本備份檢查清單</h2><p>在執行或維護服務節點前，請使用這份最終檢查清單。</p></div><div class="security-grid"><article class="security-card checklist-card" id="basic-backup-checklist-2">
 <div class="card-number">12</div>
 <h3>基本備份檢查清單</h3>
-<p>在運行或維護服務節點之前，請確認必要的恢復材料已完成備份。</p>
-<ul><li>錢包助記詞</li><li>錢包密碼</li><li>必要時備份錢包檔案</li><li>服務節點私鑰</li><li>.pem 檔案</li><li>伺服器區域與實例備註</li><li>服務節點公鑰</li><li>CLI 版本資訊</li><li>節點操作備註</li><li>一份主要加密備份</li><li>一份離線加密備份</li><li>一份單獨的紙本關鍵恢復資訊備份</li></ul>
-<p>服務節點的安全性與服務節點的運行同樣重要。</p>
+<p>開始營運或維護節點前，請確認必要的還原資料都已備份。</p>
+<ul><li>錢包助記詞</li><li>錢包密碼</li><li>必要時備份錢包檔案</li><li>服務節點私鑰</li><li>.pem 檔案</li><li>伺服器區域與實例備註</li><li>服務節點公鑰</li><li>CLI 版本資訊</li><li>節點操作備註</li><li>一份主要加密備份</li><li>一份離線加密備份</li><li>一份分開保管的紙本備份，記載重要的還原資料</li></ul>
+<p>妥善保管金鑰和還原資料，與維持節點連線同樣重要。</p>
 </article></div></section><div class="conclusion">
 <h2>結論</h2>
-<p>節點營運者不僅應知道如何啟動、重啟或恢復節點，也應知道如何保護節點背後的金鑰與檔案。更安全的備份習慣能降低可避免的風險，並有助於保護服務節點的長期運行。</p>
+<p>請熟悉節點的啟動、重新啟動與還原步驟，妥善保管金鑰與紀錄。可靠的備份有助於在發生故障時儘快恢復節點運作。</p>
 </div></div></main>
 <footer class="placeholder-footer">
 <div class="container">
 <div class="footer-bottom-row">
 <span>© 2026 jude.org · 保留所有權利</span>
-<div aria-label="社群" class="footer-social" data-community-footer=""><a aria-label="GitHub — 在新分頁開啟" class="social-icon" data-community-channel="github" href="https://github.com/Judecoin" title="GitHub — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1.1-2.7-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1.1A9.7 9.7 0 0 1 12 6.9c.8 0 1.6.1 2.4.3 1.9-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7.7.7 1.1 1.6 1.1 2.7 0 3.8-2.3 4.6-4.6 4.9.4.3.8 1 .8 2v2.6c0 .3.2.6.8.5A10 10 0 0 0 12 2Z"></path></svg></a><a aria-label="Discord — 在新分頁開啟" class="social-icon" data-community-channel="discord" href="https://discord.gg/wcwXGJPyha" title="Discord — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#5865F2"><path d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.864-.609 1.249a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.618-1.249.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.675 4.37a.07.07 0 0 0-.032.027C.533 9.043-.32 13.575.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.631.874-1.296 1.226-1.994a.076.076 0 0 0-.041-.106 13.108 13.108 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.697.772 1.362 1.225 1.993a.076.076 0 0 0 .084.029 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.03-.03ZM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.956 2.419-2.157 2.419Zm7.975 0c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.946 2.419-2.157 2.419Z"></path></svg></a><a aria-label="Telegram — 在新分頁開啟" class="social-icon" data-community-channel="telegram" href="https://t.me/JudecoinCommunity" title="Telegram — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#26A5E4"><path d="M23.91 3.79 20.3 20.84c-.27 1.21-.98 1.5-1.98.93l-5.5-4.06-2.65 2.55c-.29.3-.54.54-1.1.54l.39-5.6L19.65 5.88c.44-.39-.1-.61-.68-.22L6.38 13.58.95 11.88c-1.18-.37-1.2-1.18.25-1.75L22.44 1.94c.99-.36 1.85.23 1.47 1.85Z"></path></svg></a><a aria-label="X — 在新分頁開啟" class="social-icon" data-community-channel="x" href="https://x.com/judecoin_" title="X — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.189L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.49h2.039L6.487 3.24H4.3z"></path></svg></a><a aria-label="YouTube — 在新分頁開啟" class="social-icon" data-community-channel="youtube" href="https://www.youtube.com/@Judecoin-Community" title="YouTube — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#FF0033" d="M23.498 6.186a3.02 3.02 0 0 0-2.124-2.138C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.374.503A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.124 2.138c1.869.503 9.374.503 9.374.503s7.505 0 9.374-.503a3.02 3.02 0 0 0 2.124-2.138C24 15.93 24 12 24 12s0-3.93-.502-5.814Z"></path><path fill="#FFFFFF" d="M9.545 15.568 15.818 12 9.545 8.432Z"></path></svg></a><a aria-label="前往 Facebook — 在新分頁開啟" class="social-icon" data-community-channel="facebook" href="https://www.facebook.com/" title="前往 Facebook — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.98" fill="#FFFFFF"></circle><path fill="#0866FF" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.026 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.931-1.956 1.887v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"></path></svg></a></div>
+<div aria-label="社群" class="footer-social" data-community-footer=""><a aria-label="GitHub — 在新分頁開啟" class="social-icon" data-community-channel="github" href="https://github.com/Judecoin" title="GitHub — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1.1-2.7-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1.1A9.7 9.7 0 0 1 12 6.9c.8 0 1.6.1 2.4.3 1.9-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7.7.7 1.1 1.6 1.1 2.7 0 3.8-2.3 4.6-4.6 4.9.4.3.8 1 .8 2v2.6c0 .3.2.6.8.5A10 10 0 0 0 12 2Z"></path></svg></a><a aria-label="Discord — 在新分頁開啟" class="social-icon" data-community-channel="discord" href="https://discord.gg/wcwXGJPyha" title="Discord — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#5865F2"><path d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.864-.609 1.249a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.618-1.249.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.675 4.37a.07.07 0 0 0-.032.027C.533 9.043-.32 13.575.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.631.874-1.296 1.226-1.994a.076.076 0 0 0-.041-.106 13.108 13.108 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.697.772 1.362 1.225 1.993a.076.076 0 0 0 .084.029 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.03-.03ZM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.956 2.419-2.157 2.419Zm7.975 0c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.946 2.419-2.157 2.419Z"></path></svg></a><a aria-label="Telegram — 在新分頁開啟" class="social-icon" data-community-channel="telegram" href="https://t.me/JudecoinCommunity" title="Telegram — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#26A5E4"><path d="M23.91 3.79 20.3 20.84c-.27 1.21-.98 1.5-1.98.93l-5.5-4.06-2.65 2.55c-.29.3-.54.54-1.1.54l.39-5.6L19.65 5.88c.44-.39-.1-.61-.68-.22L6.38 13.58.95 11.88c-1.18-.37-1.2-1.18.25-1.75L22.44 1.94c.99-.36 1.85.23 1.47 1.85Z"></path></svg></a><a aria-label="X — 在新分頁開啟" class="social-icon" data-community-channel="x" href="https://x.com/judecoin_" title="X — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.189L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.49h2.039L6.487 3.24H4.3z"></path></svg></a><a aria-label="YouTube — 在新分頁開啟" class="social-icon" data-community-channel="youtube" href="https://www.youtube.com/@Judecoin-Community" title="YouTube — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#FF0033" d="M23.498 6.186a3.02 3.02 0 0 0-2.124-2.138C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.374.503A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.124 2.138c1.869.503 9.374.503 9.374.503s7.505 0 9.374-.503a3.02 3.02 0 0 0 2.124-2.138C24 15.93 24 12 24 12s0-3.93-.502-5.814Z"></path><path fill="#FFFFFF" d="M9.545 15.568 15.818 12 9.545 8.432Z"></path></svg></a><a aria-label="前往 Facebook — 在新分頁開啟" class="social-icon" data-community-channel="facebook" href="https://www.facebook.com/profile.php?id=100087735516612" title="前往 Facebook — 在新分頁開啟" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.98" fill="#FFFFFF"></circle><path fill="#0866FF" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.026 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.931-1.956 1.887v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"></path></svg></a></div>
 </div>
 </div>
 </footer>
-<script src="../assets/js/site.js?v=20261218r3"></script></body>
+<script src="../assets/js/site.js?v=20261218r7"></script></body>
 </html>
