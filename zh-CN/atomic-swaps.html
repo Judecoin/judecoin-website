@@ -1,0 +1,94 @@
+<!doctype html>
+<html data-current-page="atomic-swaps.html" data-lang-code="zh-CN" data-page="atomic-swaps.html" data-selected-language="zh-CN" data-theme="light" lang="zh-CN" data-lang-label="语言" data-menu-label="菜单" data-menu-close="关闭菜单" data-theme-label="切换主题" data-copy-label="已复制" data-snapshot="数据快照" data-retry="重试中" data-source-label="数据来源">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>原子交换 | 犹大币</title>
+<meta content="犹大币原子交换的工作原理、跨链交易对和退款机制。" name="description">
+<script src="../assets/js/auto-theme.js?v=20261218r3"></script>
+<link href="../assets/css/base.css" rel="stylesheet">
+<link href="../assets/css/theme.css" rel="stylesheet">
+<link href="../assets/css/navigation.css" rel="stylesheet">
+<link href="../assets/css/footer.css" rel="stylesheet">
+<link href="../assets/css/components.css" rel="stylesheet">
+<link href="../assets/css/pages/atomic-swaps.css" rel="stylesheet">
+<link href="../assets/css/content-typography.css" rel="stylesheet">
+<link href="../assets/css/final-overrides.css" rel="stylesheet">
+<link href="../assets/css/site-complete-fixes.css?v=20260603-hero-wrap-android-final-v2" rel="stylesheet">
+<meta content="notranslate" name="google"><meta content="index, follow" name="robots"><link href="https://www.judecoin.info/zh-CN/atomic-swaps.html" rel="canonical"><link href="https://www.judecoin.info/atomic-swaps.html" hreflang="en" rel="alternate"><link href="https://www.judecoin.info/zh-CN/atomic-swaps.html" hreflang="zh-CN" rel="alternate"><link href="https://www.judecoin.info/zh-TW/atomic-swaps.html" hreflang="zh-TW" rel="alternate"><link href="https://www.judecoin.info/de/atomic-swaps.html" hreflang="de" rel="alternate"><link href="https://www.judecoin.info/ja/atomic-swaps.html" hreflang="ja" rel="alternate"><link href="https://www.judecoin.info/ko/atomic-swaps.html" hreflang="ko" rel="alternate"><link href="https://www.judecoin.info/it/atomic-swaps.html" hreflang="it" rel="alternate"><link href="https://www.judecoin.info/nl/atomic-swaps.html" hreflang="nl" rel="alternate"><link href="https://www.judecoin.info/ru/atomic-swaps.html" hreflang="ru" rel="alternate"><link href="https://www.judecoin.info/es/atomic-swaps.html" hreflang="es" rel="alternate"><link href="https://www.judecoin.info/atomic-swaps.html" hreflang="x-default" rel="alternate"><meta content="website" property="og:type"><meta content="犹大币" property="og:site_name"><meta content="原子交换 | 犹大币" property="og:title"><meta content="犹大币原子交换的工作原理、跨链交易对和退款机制。" property="og:description"><meta content="https://www.judecoin.info/zh-CN/atomic-swaps.html" property="og:url"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" property="og:image"><meta content="zh_CN" property="og:locale"><meta content="summary_large_image" name="twitter:card"><meta content="原子交换 | 犹大币" name="twitter:title"><meta content="犹大币原子交换的工作原理、跨链交易对和退款机制。" name="twitter:description"><meta content="https://www.judecoin.info/assets/images/judecoin-logo.png" name="twitter:image"><link href="../assets/css/community-icons.css?v=20260909-final" rel="stylesheet"></head>
+<body data-i18n-mode="translated" data-selected-lang="zh-CN">
+<header class="site-header">
+<a class="logo notranslate" href="index.html" title="首页"><span class="logo-mark"><img alt="犹大币" src="../assets/images/judecoin-logo.png"></span><span class="logo-word">JUDECOIN</span></a>
+<nav class="nav"><div class="nav-item"><button class="nav-button" type="button">犹大币</button><div class="dropdown"><a href="what-is-judecoin.html">什么是犹大币？</a><a href="why-buy-jude.html">为什么购买 $JUDE？</a><a href="roadmap.html">路线图</a><a href="faq.html">常见问题</a></div></div><div class="nav-item"><button class="nav-button" type="button">质押</button><div class="dropdown"><a href="how-do-I-stake-$JUDE.html">如何质押 $JUDE？</a><a href="service-nodes.html">服务节点</a></div></div><div class="nav-item"><button class="nav-button" type="button">开发</button><div class="dropdown"><a href="what-can-be-built.html">可以开发哪些应用？</a><a href="atomic-swaps.html">原子交换</a><a href="https://www.judeblock.org/" rel="noopener noreferrer" target="_blank">区块链浏览器 Ⅰ</a><a href="https://www.judeblock.net" rel="noopener noreferrer" target="_blank">区块链浏览器 Ⅱ</a><a href="https://judeblock.io" rel="noopener noreferrer" target="_blank">区块链浏览器 Ⅲ</a></div></div><div class="nav-item"><button class="nav-button" type="button">社区</button><div class="dropdown"><a href="get-involved.html">参与项目</a><a href="who-uses-judecoin.html">谁在使用犹大币？</a><a href="community-news.html">社区动态</a><a href="security.html">安全中心</a><a href="join-us.html">加入我们</a></div></div></nav>
+<div class="header-actions"><div aria-label="语言" class="lang-switch notranslate" translate="no">
+<button aria-expanded="false" aria-haspopup="true" aria-label="语言 · 简体中文" class="control lang-button notranslate" translate="no" type="button">简体中文 <span aria-hidden="true">⌃</span></button>
+<div class="lang-menu notranslate" role="menu" translate="no">
+<a class="notranslate" data-lang="en" href="../atomic-swaps.html" role="menuitem" translate="no">English</a>
+<a aria-current="true" class="active notranslate" data-lang="zh-CN" href="../zh-CN/atomic-swaps.html" role="menuitem" translate="no">简体中文</a>
+<a class="notranslate" data-lang="zh-TW" href="../zh-TW/atomic-swaps.html" role="menuitem" translate="no">繁體中文</a>
+<a class="notranslate" data-lang="de" href="../de/atomic-swaps.html" role="menuitem" translate="no">Deutsch</a>
+<a class="notranslate" data-lang="ja" href="../ja/atomic-swaps.html" role="menuitem" translate="no">日本語</a>
+<a class="notranslate" data-lang="ko" href="../ko/atomic-swaps.html" role="menuitem" translate="no">한국어</a>
+<a class="notranslate" data-lang="it" href="../it/atomic-swaps.html" role="menuitem" translate="no">Italiano</a>
+<a class="notranslate" data-lang="nl" href="../nl/atomic-swaps.html" role="menuitem" translate="no">Nederlands</a>
+<a class="notranslate" data-lang="ru" href="../ru/atomic-swaps.html" role="menuitem" translate="no">русский язык</a>
+<a class="notranslate" data-lang="es" href="../es/atomic-swaps.html" role="menuitem" translate="no">Español</a>
+</div>
+</div><button aria-label="切换主题" class="control" data-theme-toggle="">☾</button><a aria-label="下载钱包" class="btn btn-primary header-download-link" href="downloads.html" title="下载钱包">下载钱包</a></div>
+</header>
+<main class="atomic-page">
+<section aria-labelledby="atomic-title" class="atomic-shell hero-grid">
+<div class="hero-copy">
+<h1 class="hero-title" id="atomic-title">原子交换</h1>
+<p class="hero-lead">跨链兑换加密货币，无需将资产交由第三方保管。</p>
+<p class="hero-text">原子交换让双方直接兑换不同区块链上的加密货币，无需依赖交易所或其他受信任的中介机构。通过合约交易、哈希值、共享秘密值与退款机制，双方可完成交换，或在期限届满后各自取回资产。</p>
+</div>
+<div aria-label="原子交换" class="protocol-card">
+<span aria-hidden="true" class="orbit o1"></span><span aria-hidden="true" class="orbit o2"></span><span aria-hidden="true" class="orbit o3"></span>
+<span aria-hidden="true" class="protocol-line a"></span><span aria-hidden="true" class="protocol-line b"></span><span aria-hidden="true" class="flow-dot"></span>
+<div class="protocol-core"><span aria-label="犹大币" class="j-mask" role="img"></span></div>
+<div class="protocol-node node-btc">比特币合约</div><div class="protocol-node node-secret">共享秘密值</div><div class="protocol-node node-jude">犹大币合约</div><div class="protocol-node node-refund">退款途径</div>
+</div>
+</section>
+<div class="atomic-shell">
+<section aria-labelledby="how-title" class="page-section">
+<div class="section-head"><h2 class="section-title" id="how-title">原子交换如何运作</h2><p class="section-copy">原子交换使用两份合约，分别设于两条独立的区块链上。双方先分享哈希值，直到其中一方领取资产时，秘密值才会公开。另一方即可用该秘密值完成交换。若交换未完成，双方可在各自的期限届满后通过退款机制取回资产。</p></div>
+<div class="lifecycle-panel">
+<div class="lifecycle-grid">
+<article class="contract-card"><h3 class="contract-title">比特币合约</h3><p>发起方通过合约交易锁定资产。对方可凭秘密值领取资产，若交换未完成，发起方可通过退款机制取回资产。</p><div class="refund-window">退款等待时间：48 小时</div></article>
+<article class="secret-card"><h3 class="secret-title">同一个秘密值串联两条区块链。</h3><p>双方可通过哈希值预先设置相互对应的合约条件，直到领取资产时才公开秘密值。</p></article>
+<article class="contract-card"><h3 class="contract-title">犹大币合约</h3><p>参与方将资产存入对应的合约。领取这笔资产时，秘密值会随之公开，另一方即可凭此秘密值领取另一条链上的资产。</p><div class="refund-window">退款等待时间：24 小时</div></article>
+</div>
+<div aria-label="原子交换" class="lifecycle-flow"><span>建立秘密值</span><span>分享哈希值</span><span>双方存入资产</span><span>公开秘密值</span><span>领取或退款</span></div>
+</div>
+</section>
+<section aria-labelledby="pairs-title" class="page-section">
+<div class="section-head"><h2 class="section-title" id="pairs-title">交易对</h2><p class="section-copy">各交易对采用相同的原子交换模式。双方通过两条独立的区块链、相互对应的合约条件和共享秘密值，直接完成结算。</p></div>
+<div class="pairs-grid">
+<article class="pair-card"><div class="pair-visual"><span class="asset-frame btc">₿</span><span class="pair-line"></span><span class="asset-frame jude"><span aria-label="犹大币" class="j-mask" role="img"></span></span></div><h3 class="pair-title">比特币 ⇄ 犹大币</h3><p>比特币 与犹大币通过合约交易、哈希锁、秘密值揭露与超时退款机制进行跨链交换。</p></article>
+<article class="pair-card"><div class="pair-visual"><span class="asset-frame jude"><span aria-label="犹大币" class="j-mask" role="img"></span></span><span class="pair-line"></span><span class="asset-frame eth"><svg aria-hidden="true" class="eth-logo" focusable="false" viewBox="0 0 256 417"><path d="M127.9 0 125.1 9.5v275.2l2.8 2.8 127.9-75.6z" fill="#8A92B2"></path><path d="M127.9 0 0 211.9l127.9 75.6V154.1z" fill="#62688F"></path><path d="M127.9 311.7 126.3 313v98.1l1.6 4.6L256 236z" fill="#454A75"></path><path d="M127.9 415.7v-104L0 236z" fill="#8A92B2"></path><path d="M127.9 287.5 255.8 212l-127.9-57.9z" fill="#343434"></path><path d="M0 212l127.9 75.5V154.1z" fill="#62688F"></path></svg></span></div><h3 class="pair-title">犹大币 ⇄ 以太坊</h3><p>犹大币与 以太坊 采用相同的原子交换模式，通过两条独立区块链上的密码学条件直接完成跨链结算。</p></article>
+</div>
+</section>
+<section aria-labelledby="btc-jude-title" class="page-section">
+<article class="atomic-article">
+<h2 class="section-title" id="btc-jude-title">比特币 ⇄ 犹大币原子交换</h2>
+<p>比特币 与犹大币可直接兑换，无需通过加密货币交易所或其他受信任的中介机构。交换流程结合合约交易、哈希值、共享秘密值与退款机制，让双方完成交换，或在流程中断时各自取回资产。</p>
+<div class="article-columns">
+<div><div class="article-block"><h3 class="article-subtitle">支持的币种与钱包</h3><p>用比特币兑换 JUDE 时，比特币一侧需要兼容的钱包和 BTC 与 JUDE 的原子交换工具，犹大币一侧则使用自己的钱包和相应的合约流程。</p><p>启动钱包或交换工具前，请先验证所用的软件版本。原子交换无需依赖受信任的交易中介，用户仍须谨慎管理软件与密钥。</p></div></div>
+<div><div class="article-block"><h3 class="article-subtitle">交换机制</h3><p>发起方建立期限较长的合约交易。公开秘密值即可领取资产，超时则可退款。参与方在另一条链上建立期限较短的对应合约。任一方领取资产后，秘密值便会公开，另一方即可用它领取资产。</p><p>用比特币兑换犹大币为例，比特币端的退款等待时间为 48 小时，犹大币端则为 24 小时。这样的时间差让参与方在秘密值公开后有充足时间领取资产，也有助于在交换未完成时保障双方。</p></div></div>
+</div>
+<div class="article-note"><p>关键在于原子性。双方要么都能完成交换，要么可在各自的期限届满后通过合约申请退款。</p></div>
+</article>
+</section>
+</div>
+</main>
+<footer class="placeholder-footer">
+<div class="container">
+<div class="footer-bottom-row">
+<span>© 2026 jude.org · 保留所有权利</span>
+<div aria-label="社区" class="footer-social" data-community-footer=""><a aria-label="GitHub — 在新分页打开" class="social-icon" data-community-channel="github" href="https://github.com/Judecoin" title="GitHub — 在新分页打开" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1.1-2.7-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1.1A9.7 9.7 0 0 1 12 6.9c.8 0 1.6.1 2.4.3 1.9-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7.7.7 1.1 1.6 1.1 2.7 0 3.8-2.3 4.6-4.6 4.9.4.3.8 1 .8 2v2.6c0 .3.2.6.8.5A10 10 0 0 0 12 2Z"></path></svg></a><a aria-label="Discord — 在新分页打开" class="social-icon" data-community-channel="discord" href="https://discord.gg/wcwXGJPyha" title="Discord — 在新分页打开" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#5865F2"><path d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.864-.609 1.249a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.618-1.249.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.675 4.37a.07.07 0 0 0-.032.027C.533 9.043-.32 13.575.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.631.874-1.296 1.226-1.994a.076.076 0 0 0-.041-.106 13.108 13.108 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.697.772 1.362 1.225 1.993a.076.076 0 0 0 .084.029 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.03-.03ZM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.956 2.419-2.157 2.419Zm7.975 0c-1.182 0-2.157-1.085-2.157-2.419s.956-2.419 2.157-2.419c1.211 0 2.176 1.095 2.157 2.419 0 1.334-.946 2.419-2.157 2.419Z"></path></svg></a><a aria-label="Telegram — 在新分页打开" class="social-icon" data-community-channel="telegram" href="https://t.me/JudecoinCommunity" title="Telegram — 在新分页打开" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#26A5E4"><path d="M23.91 3.79 20.3 20.84c-.27 1.21-.98 1.5-1.98.93l-5.5-4.06-2.65 2.55c-.29.3-.54.54-1.1.54l.39-5.6L19.65 5.88c.44-.39-.1-.61-.68-.22L6.38 13.58.95 11.88c-1.18-.37-1.2-1.18.25-1.75L22.44 1.94c.99-.36 1.85.23 1.47 1.85Z"></path></svg></a><a aria-label="X — 在新分页打开" class="social-icon" data-community-channel="x" href="https://x.com/judecoin_" title="X — 在新分页打开" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.189L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.49h2.039L6.487 3.24H4.3z"></path></svg></a><a aria-label="YouTube — 在新分页打开" class="social-icon" data-community-channel="youtube" href="https://www.youtube.com/@Judecoin-Community" title="YouTube — 在新分页打开" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#FF0033" d="M23.498 6.186a3.02 3.02 0 0 0-2.124-2.138C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.374.503A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.124 2.138c1.869.503 9.374.503 9.374.503s7.505 0 9.374-.503a3.02 3.02 0 0 0 2.124-2.138C24 15.93 24 12 24 12s0-3.93-.502-5.814Z"></path><path fill="#FFFFFF" d="M9.545 15.568 15.818 12 9.545 8.432Z"></path></svg></a><a aria-label="前往 Facebook — 在新分页打开" class="social-icon" data-community-channel="facebook" href="https://www.facebook.com/" title="前往 Facebook — 在新分页打开" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.98" fill="#FFFFFF"></circle><path fill="#0866FF" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.026 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.931-1.956 1.887v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"></path></svg></a></div>
+</div>
+</div>
+</footer>
+<script src="../assets/js/site.js?v=20261218r3"></script></body>
+</html>

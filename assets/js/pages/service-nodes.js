@@ -4,11 +4,11 @@
       const shell = button.closest('.code-shell');
       const code = shell ? shell.querySelector('pre code') : null;
       if (!code) return;
-      const text = code.innerText;
+      const text = code.textContent;
       try {
         await navigator.clipboard.writeText(text);
         const old = button.textContent;
-        button.textContent = 'Copied';
+        button.textContent = document.documentElement.dataset.copyLabel;
         setTimeout(function () { button.textContent = old; }, 1200);
       } catch (e) {
         const range = document.createRange();

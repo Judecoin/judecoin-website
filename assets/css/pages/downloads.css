@@ -175,7 +175,7 @@ footer.site-footer{
 .dl-section-head h2,.dl-panel-head h2,.dl-mini-head h2{font-family:var(--fontSerif,var(--font-serif,Georgia,"Times New Roman",serif))!important;font-size:clamp(27px,2.25vw,36px)!important;line-height:1.05!important;letter-spacing:-.045em!important;font-weight:500!important;color:var(--text)!important;}
 .dl-wallet-card h3{font-family:var(--fontSerif,var(--font-serif,Georgia,"Times New Roman",serif))!important;font-size:clamp(27px,2.25vw,36px)!important;line-height:1.05!important;letter-spacing:-.045em!important;font-weight:500!important;color:var(--text)!important;}
 
-/* Decorative download hero animation. */
+ 
 .dl-net-visual{
   --dl-net-green:#49c6a5;
   --dl-net-gold:#d8c196;

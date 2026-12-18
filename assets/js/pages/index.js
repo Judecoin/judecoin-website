@@ -241,7 +241,7 @@
   function init() {
     addRevealEffects();
     addHeroOrbs();
-    addMetricCounters();
+
     addCanvas();
   }
 

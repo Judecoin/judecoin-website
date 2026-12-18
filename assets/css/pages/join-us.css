@@ -1,4 +1,4 @@
-/* Community channel page styles. */
+ 
 .join-page {
   --join-card-bg: color-mix(in srgb, var(--surface) 93%, transparent);
   --join-accent: var(--green-bright);
@@ -159,7 +159,7 @@ html body main.join-page .join-security > a { color: var(--join-accent); font-si
   .join-logo { color: CanvasText; }
 }
 
-/* Community channel layout. */
+ 
 html body main.join-page h1.join-title { margin-top: 0 !important; }
 html body main.join-page p.join-slogan {
   margin: 8px auto 0 !important;
