@@ -17,6 +17,7 @@ It provides access to project information, JUDE resources, staking guidance, eco
 - **Judecoin**
   - [What is Judecoin?](https://www.judecoin.info/what-is-judecoin.html)
   - [Why buy $JUDE?](https://www.judecoin.info/why-buy-jude.html)
+  - [Consensus Evolution](https://www.judecoin.info/consensus-evolution.html)
   - [Roadmap](https://www.judecoin.info/roadmap.html)
   - [FAQ](https://www.judecoin.info/faq.html)
 
